@@ -1,4 +1,4 @@
-from socket import * 
+from socket import *
 import time
 import os
 
@@ -14,15 +14,15 @@ ALLOWED_PATHS = ["index.html", "test.html"]
 
 # logging
 def action_logging(input):
-  logging(f"[{time.ctime()}]")
-  logging(input)
-  logging("\n")
-  print(f"[{time.ctime()}]")
-  print(input)
+    logging(f"[{time.ctime()}]")
+    logging(input)
+    logging("\n")
+    print(f"[{time.ctime()}]")
+    print(input)
 
 def logging(input):
-  with open("log.txt", "a") as log:
-    log.write(input)
+    with open("log.txt", "a") as log:
+        log.write(input)
 
 def log_function_call(func):
     def wrapper(*args, **kwargs):
@@ -38,35 +38,34 @@ def log_function_call(func):
     return wrapper
 
 
-  
 
-@log_function_call  
+@log_function_call
 def send_response_to_client(response:str) -> None:
-  action_logging(f"server responded: {response}")
-  Connection_socket.send(response.encode())
-  Connection_socket.close()
-  action_logging("connection closed")
+    action_logging(f"server responded: {response}")
+    Connection_socket.send(response.encode())
+    Connection_socket.close()
+    action_logging("connection closed")
 
 @log_function_call
 def http_request_line_check(qry:str) -> list:
-  get, path, version = qry.split(' ') #split http -> 0:[get] 1:[/...] 2:[http/1.1\r\n]
-  if get != 'GET':
-    send_response_to_client(server_HTTP_response(400, "operation not autoherised"))
-  if version in HTTP_VERSIONS:
-    send_response_to_client(server_HTTP_response(400, "version not supported"))
-  return path
-  
+    get, path, version = qry.split(' ') #split http -> 0:[get] 1:[/...] 2:[http/1.1\r\n]
+    if get != 'GET':
+        send_response_to_client(server_HTTP_response(400, "operation not autoherised"))
+    if version in HTTP_VERSIONS:
+        send_response_to_client(server_HTTP_response(400, "version not supported"))
+    return path
+
+
 @log_function_call
 def http_get_rel_path(path:str) -> str|None:
-  
-    if path == "/" : "/index.html"
 
+    if path == "/" : "/index.html"
 
     cleaned = os.path.normpath(path.lstrip("/"))
     if cleaned.startswith(".."):
         return None
     return cleaned
-  
+
 
 
 
@@ -95,7 +94,7 @@ def server_HTTP_response(status: int, body, headers: dict | None = None):
     #print("1")
     reason = RESPONSE_PHRASES.get(status, "Unknown")
     lines = [f"HTTP/1.1 {status} {reason}"]
-    
+
     base_headers = {
         "Date": time.strftime("%a, %d %b %Y %H:%M:%S GMT", time.gmtime()),
         "Server": "TinyPy/0.1",
@@ -140,7 +139,7 @@ while True:
             # We only support GET in this tiny server
             body = b"Only GET supported."
             Connection_socket.sendall(server_HTTP_response(400))
-            
+
 
         headers = {}
         for h in lines[1:]:
@@ -155,12 +154,12 @@ while True:
 
         with open(rel_path, "rb") as f:
             body = f.read()
-        
-                
+
+
         resp = server_HTTP_response(200, body, {"Content-Type": "text/html"})
 
         Connection_socket.sendall(resp)
-        
+
         if resp:
             """  http_get_request = http_request_line_check(http_request)
             http_request_data = http_get_rel_path(http_get_request)
