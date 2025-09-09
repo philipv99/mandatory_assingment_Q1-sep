@@ -56,9 +56,9 @@ def http_request_line_check(qry:str) -> list:
 
 @log_function_call
 def http_get_rel_path(path):
-    if path == "/" : "/index.html"
-
-    cleaned = os.path.normpath("index.html")
+    if path == "" or path == "/": path = "index.html"
+    print(path)
+    cleaned = os.path.normpath(path.removeprefix("/"))
     print("clean", cleaned)
     return cleaned
 

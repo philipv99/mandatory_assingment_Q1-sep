@@ -1,0 +1,116 @@
+ - - [Tue Sep  9 12:23:44 2025] server is started.
+('127.0.0.1', 49197) - - [Tue Sep  9 12:23:48 2025] connected
+('127.0.0.1', 49197) - - [Tue Sep  9 12:23:48 2025] message resived: GET / HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+DNT: 1
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Sec-Purpose: prefetch;prerender
+Purpose: prefetch
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9,da;q=0.8,de;q=0.7
+[Tue Sep  9 12:23:48 2025]Calling function: http_get_rel_path with arguments: ('/',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0028 seconds)
+[Tue Sep  9 12:23:48 2025]Calling function: server_HTTP_response with arguments: (200, b'<!DOCTYPE html>\r\n<html lang="en">\r\n<head>\r\n  <meta charset="UTF-8">\r\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\r\n  <title>Document</title>\r\n</head>\r\n<body>\r\n  dette er vores mandatory opgave\r\n</body>\r\n</html>', {'Content-Type': 'text/html'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0021 seconds)
+('127.0.0.1', 49197) - - [Tue Sep  9 12:23:48 2025] message resived: GET / HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+DNT: 1
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Sec-Purpose: prefetch;prerender
+Purpose: prefetch
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9,da;q=0.8,de;q=0.7
+('127.0.0.1', 49197) - - [Tue Sep  9 12:23:48 2025] connection closed
+('127.0.0.1', 64771) - - [Tue Sep  9 12:23:48 2025] connected
+('127.0.0.1', 64771) - - [Tue Sep  9 12:24:52 2025] message resived: 
+[Tue Sep  9 12:24:52 2025]Calling function: server_HTTP_response with arguments: (400, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0036 seconds)
+SERVER - - [Tue Sep  9 12:24:52 2025] Error: The resived request lenght to short or long!
+('127.0.0.1', 64771) - - [Tue Sep  9 12:24:52 2025] connection closed
+('127.0.0.1', 59205) - - [Tue Sep  9 12:26:06 2025] connected
+('127.0.0.1', 59205) - - [Tue Sep  9 12:26:06 2025] message resived: GET /test.html HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+DNT: 1
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9,da;q=0.8,de;q=0.7
+[Tue Sep  9 12:26:06 2025]Calling function: http_get_rel_path with arguments: ('/test.html',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0039 seconds)
+[Tue Sep  9 12:26:06 2025]Calling function: server_HTTP_response with arguments: (200, b'<!DOCTYPE html>\r\n<html lang="en">\r\n<head>\r\n  <meta charset="UTF-8">\r\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\r\n  <title>test</title>\r\n</head>\r\n<body>\r\n  this is test html\r\n</body>\r\n</html>', {'Content-Type': 'text/html'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0029 seconds)
+('127.0.0.1', 59205) - - [Tue Sep  9 12:26:06 2025] message resived: GET /test.html HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+DNT: 1
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9,da;q=0.8,de;q=0.7
+('127.0.0.1', 59205) - - [Tue Sep  9 12:26:06 2025] connection closed
+('127.0.0.1', 52163) - - [Tue Sep  9 12:26:06 2025] connected
+('127.0.0.1', 52163) - - [Tue Sep  9 12:27:52 2025] message resived: 
+[Tue Sep  9 12:27:52 2025]Calling function: server_HTTP_response with arguments: (400, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0020 seconds)
+SERVER - - [Tue Sep  9 12:27:52 2025] Error: The resived request lenght to short or long!
+('127.0.0.1', 52163) - - [Tue Sep  9 12:27:52 2025] connection closed
+('127.0.0.1', 62992) - - [Tue Sep  9 12:27:52 2025] connected
+('127.0.0.1', 62992) - - [Tue Sep  9 12:27:52 2025] message resived: 
+[Tue Sep  9 12:27:52 2025]Calling function: server_HTTP_response with arguments: (400, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0010 seconds)
+SERVER - - [Tue Sep  9 12:27:52 2025] Error: The resived request lenght to short or long!
+('127.0.0.1', 62992) - - [Tue Sep  9 12:27:52 2025] connection closed
+('127.0.0.1', 49874) - - [Tue Sep  9 12:28:01 2025] connected
+('127.0.0.1', 49874) - - [Tue Sep  9 12:28:01 2025] message resived: GET /aqndet.html HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+DNT: 1
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9,da;q=0.8,de;q=0.7
+[Tue Sep  9 12:28:01 2025]Calling function: http_get_rel_path with arguments: ('/aqndet.html',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0020 seconds)
+[Tue Sep  9 12:28:01 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0020 seconds)
+[Tue Sep  9 12:28:01 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0030 seconds)
+('127.0.0.1', 49874) - - [Tue Sep  9 12:28:01 2025] b'HTTP/1.1 404 Not Found\r\nDate: Tue, 09 Sep 2025 10:28:01 GMT\r\nServer: mandatsy_http_server/0.1\r\nContent-Length: 0\r\nConnection: close\r\n\r\n' 80
+SERVER - - [Tue Sep  9 12:28:01 2025] Error: [Errno 2] No such file or directory: 'aqndet.html'!
+('127.0.0.1', 49874) - - [Tue Sep  9 12:28:01 2025] connection closed
+('127.0.0.1', 57892) - - [Tue Sep  9 12:28:01 2025] connected
