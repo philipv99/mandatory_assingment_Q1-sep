@@ -13,12 +13,10 @@ ALLOWED_PATHS = ["index.html", "test.html"]
 
 
 # logging
-def action_logging(input):
-    logging(f"[{time.ctime()}]")
-    logging(input)
+def action_logging(addr, http_response):
+    logging(f"{addr} - - [{time.ctime()}] {http_response}")
     logging("\n")
-    print(f"[{time.ctime()}]")
-    print(input)
+    print(f"{addr} - - [{time.ctime()}] {http_response}")
 
 def logging(input):
     with open("log.txt", "a") as log:
@@ -57,23 +55,18 @@ def http_request_line_check(qry:str) -> list:
 
 
 @log_function_call
-def http_get_rel_path(path:str) -> str|None:
-
+def http_get_rel_path(path):
     if path == "/" : "/index.html"
 
-    cleaned = os.path.normpath(path.lstrip("/"))
-    if cleaned.startswith(".."):
-        return None
+    cleaned = os.path.normpath("index.html")
+    print("clean", cleaned)
     return cleaned
-
-
 
 
 
 def read_until_double_crlf(conn: socket) -> bytes:
     """Read headers until CRLFCRLF. Simple and good enough for small requests."""
     data = b""
-    #print(data)
     while b"\r\n\r\n" not in data:
         chunk = conn.recv(4096)
         if not chunk:
@@ -91,13 +84,12 @@ RESPONSE_PHRASES = {
 
 @log_function_call
 def server_HTTP_response(status: int, body, headers: dict | None = None):
-    #print("1")
     reason = RESPONSE_PHRASES.get(status, "Unknown")
     lines = [f"HTTP/1.1 {status} {reason}"]
 
     base_headers = {
         "Date": time.strftime("%a, %d %b %Y %H:%M:%S GMT", time.gmtime()),
-        "Server": "TinyPy/0.1",
+        "Server": "mandatsy_http_server/0.1",
         "Content-Length": str(len(body)),
         "Connection": "close",
     }
@@ -108,22 +100,19 @@ def server_HTTP_response(status: int, body, headers: dict | None = None):
     lines.append("")  # end of headers
     lines.append("")  # header/body separator => adds the required extra CRLF
     head = "\r\n".join(lines).encode("iso-8859-1", errors="replace")
-
-    #print(head)
-    #print(body)
     return head + body
 
 
 
 #server stat
-action_logging("server is started.")
+action_logging("", "server is started.")
 while True:
     Connection_socket, addr = server_socket.accept()
-    action_logging(f"connected: [{addr}]")
+    action_logging(addr, "connected")
 
     try:
         raw = read_until_double_crlf(Connection_socket)
-        action_logging(f"message resived: {raw.decode().strip()}")
+        action_logging(addr, f"message resived: {raw.decode().strip()}")
         header_text = raw.split(b"\r\n\r\n", 1)[0].decode()
         lines = header_text.split("\r\n")
 
@@ -131,6 +120,7 @@ while True:
         parts = request_line.split(" ")
         if len(parts) != 3:
             Connection_socket.sendall(server_HTTP_response(400, b""))
+            raise ValueError("The resived request lenght to short or long")
         method, path, version = parts
 
 
@@ -139,6 +129,7 @@ while True:
             # We only support GET in this tiny server
             body = b"Only GET supported."
             Connection_socket.sendall(server_HTTP_response(400))
+            raise ValueError("Http function not surportet, try >GET<")
 
 
         headers = {}
@@ -147,10 +138,12 @@ while True:
                 k, v = h.split(":", 1)
 
                 headers[k.strip().lower()] = v.strip()
-
+            
         rel_path = http_get_rel_path(path)
         if rel_path not in ALLOWED_PATHS:
             Connection_socket.sendall(server_HTTP_response(404, b""))
+            Connection_socket.__sizeof__()
+            action_logging(addr, f"{server_HTTP_response(404, b"")} {Connection_socket.__sizeof__()}")
 
         with open(rel_path, "rb") as f:
             body = f.read()
@@ -165,11 +158,12 @@ while True:
             http_request_data = http_get_rel_path(http_get_request)
         send_response_to_client(server_HTTP_response(200, http_request_data.lenght())) """
 
-        action_logging(f"message resived: {raw.decode().strip()}")
+        action_logging(addr, f"message resived: {raw.decode().strip()}")
+        
     except Exception as e:
-        action_logging(f"server sendt: {e}")
+        action_logging("SERVER", f"Error: {e}!")
         #send_response_to_client(server_HTTP_response(400))
     finally:
         Connection_socket.shutdown(SHUT_WR)
-        action_logging(f"{addr} connection closed")
+        action_logging(addr, "connection closed")
 
