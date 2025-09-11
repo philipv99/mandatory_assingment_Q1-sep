@@ -44,14 +44,6 @@ def send_response_to_client(response:str) -> None:
     Connection_socket.close()
     action_logging("connection closed")
 
-@log_function_call
-def http_request_line_check(qry:str) -> list:
-    get, path, version = qry.split(' ') #split http -> 0:[get] 1:[/...] 2:[http/1.1\r\n]
-    if get != 'GET':
-        send_response_to_client(server_HTTP_response(400, "operation not autoherised"))
-    if version in HTTP_VERSIONS:
-        send_response_to_client(server_HTTP_response(400, "version not supported"))
-    return path
 
 
 @log_function_call
@@ -65,14 +57,13 @@ def http_get_rel_path(path):
 
 
 def read_until_double_crlf(conn: socket) -> bytes:
-    """Read headers until CRLFCRLF. Simple and good enough for small requests."""
     data = b""
     while b"\r\n\r\n" not in data:
         chunk = conn.recv(4096)
         if not chunk:
             break
         data += chunk
-        if len(data) > 65536:  # defensive: 64 KB header cap
+        if len(data) > 65536:  
             break
     return data
 
@@ -89,7 +80,7 @@ def server_HTTP_response(status: int, body, headers: dict | None = None):
 
     base_headers = {
         "Date": time.strftime("%a, %d %b %Y %H:%M:%S GMT", time.gmtime()),
-        "Server": "mandatsy_http_server/0.1",
+        "Server": "mandatory_http_server/0.1",
         "Content-Length": str(len(body)),
         "Connection": "close",
     }
@@ -97,14 +88,13 @@ def server_HTTP_response(status: int, body, headers: dict | None = None):
         base_headers.update(headers)
     for k, v in base_headers.items():
         lines.append(f"{k}: {v}")
-    lines.append("")  # end of headers
-    lines.append("")  # header/body separator => adds the required extra CRLF
+    lines.append("")  
+    lines.append("") 
     head = "\r\n".join(lines).encode("iso-8859-1", errors="replace")
     return head + body
 
 
 
-#server stat
 action_logging("", "server is started.")
 while True:
     Connection_socket, addr = server_socket.accept()
@@ -126,7 +116,6 @@ while True:
 
 
         if method != "GET":
-            # We only support GET in this tiny server
             body = b"Only GET supported."
             Connection_socket.sendall(server_HTTP_response(400))
             raise ValueError("Http function not surportet, try >GET<")
@@ -141,9 +130,10 @@ while True:
             
         rel_path = http_get_rel_path(path)
         if rel_path not in ALLOWED_PATHS:
-            Connection_socket.sendall(server_HTTP_response(404, b""))
+            Connection_socket.sendall(server_HTTP_response(404, b"404 Not Found"))
             Connection_socket.__sizeof__()
-            action_logging(addr, f"{server_HTTP_response(404, b"")} {Connection_socket.__sizeof__()}")
+            action_logging(addr, f"{server_HTTP_response(404, b"404 Not Found")} {Connection_socket.__sizeof__()}")
+            continue
 
         with open(rel_path, "rb") as f:
             body = f.read()
@@ -153,16 +143,10 @@ while True:
 
         Connection_socket.sendall(resp)
 
-        if resp:
-            """  http_get_request = http_request_line_check(http_request)
-            http_request_data = http_get_rel_path(http_get_request)
-        send_response_to_client(server_HTTP_response(200, http_request_data.lenght())) """
-
         action_logging(addr, f"message resived: {raw.decode().strip()}")
         
     except Exception as e:
         action_logging("SERVER", f"Error: {e}!")
-        #send_response_to_client(server_HTTP_response(400))
     finally:
         Connection_socket.shutdown(SHUT_WR)
         action_logging(addr, "connection closed")

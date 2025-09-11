@@ -114,3 +114,919 @@ Accept-Language: en-US,en;q=0.9,da;q=0.8,de;q=0.7
 SERVER - - [Tue Sep  9 12:28:01 2025] Error: [Errno 2] No such file or directory: 'aqndet.html'!
 ('127.0.0.1', 49874) - - [Tue Sep  9 12:28:01 2025] connection closed
 ('127.0.0.1', 57892) - - [Tue Sep  9 12:28:01 2025] connected
+ - - [Wed Sep 10 19:43:40 2025] server is started.
+('127.0.0.1', 64981) - - [Wed Sep 10 19:43:54 2025] connected
+('127.0.0.1', 64981) - - [Wed Sep 10 19:43:54 2025] message resived: GET / HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+[Wed Sep 10 19:43:54 2025]Calling function: http_get_rel_path with arguments: ('/',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0003 seconds)
+[Wed Sep 10 19:43:54 2025]Calling function: server_HTTP_response with arguments: (200, b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="UTF-8">\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\n  <title>Document</title>\n</head>\n<body>\n  dette er vores mandatory opgave\n</body>\n</html>', {'Content-Type': 'text/html'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+('127.0.0.1', 64981) - - [Wed Sep 10 19:43:54 2025] message resived: GET / HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+('127.0.0.1', 64981) - - [Wed Sep 10 19:43:54 2025] connection closed
+('127.0.0.1', 64982) - - [Wed Sep 10 19:43:54 2025] connected
+('127.0.0.1', 64982) - - [Wed Sep 10 19:43:54 2025] message resived: GET /favicon.ico HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+sec-ch-ua-platform: "Windows"
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+Accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: image
+Referer: http://localhost:10000/
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+[Wed Sep 10 19:43:54 2025]Calling function: http_get_rel_path with arguments: ('/favicon.ico',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0006 seconds)
+[Wed Sep 10 19:43:54 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+[Wed Sep 10 19:43:54 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+('127.0.0.1', 64982) - - [Wed Sep 10 19:43:54 2025] b'HTTP/1.1 404 Not Found\r\nDate: Wed, 10 Sep 2025 17:43:54 GMT\r\nServer: mandatsy_http_server/0.1\r\nContent-Length: 0\r\nConnection: close\r\n\r\n' 80
+SERVER - - [Wed Sep 10 19:43:54 2025] Error: [Errno 2] No such file or directory: 'favicon.ico'!
+('127.0.0.1', 64982) - - [Wed Sep 10 19:43:54 2025] connection closed
+('127.0.0.1', 64983) - - [Wed Sep 10 19:43:54 2025] connected
+('127.0.0.1', 64983) - - [Wed Sep 10 19:44:27 2025] connection closed
+ - - [Wed Sep 10 19:46:50 2025] server is started.
+('127.0.0.1', 65176) - - [Wed Sep 10 19:46:53 2025] connected
+('127.0.0.1', 65176) - - [Wed Sep 10 19:46:53 2025] message resived: GET / HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+Cache-Control: max-age=0
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+[Wed Sep 10 19:46:53 2025]Calling function: http_get_rel_path with arguments: ('/',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0006 seconds)
+[Wed Sep 10 19:46:53 2025]Calling function: server_HTTP_response with arguments: (200, b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="UTF-8">\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\n  <title>Document</title>\n</head>\n<body>\n  dette er vores mandatory opgave\n</body>\n</html>', {'Content-Type': 'text/html'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+('127.0.0.1', 65176) - - [Wed Sep 10 19:46:53 2025] message resived: GET / HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+Cache-Control: max-age=0
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+('127.0.0.1', 65176) - - [Wed Sep 10 19:46:53 2025] connection closed
+('127.0.0.1', 65177) - - [Wed Sep 10 19:46:53 2025] connected
+('127.0.0.1', 65177) - - [Wed Sep 10 19:47:15 2025] connection closed
+ - - [Wed Sep 10 19:47:35 2025] server is started.
+('127.0.0.1', 65277) - - [Wed Sep 10 19:47:38 2025] connected
+('127.0.0.1', 65277) - - [Wed Sep 10 19:47:38 2025] message resived: GET / HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+Cache-Control: max-age=0
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+[Wed Sep 10 19:47:38 2025]Calling function: http_get_rel_path with arguments: ('/',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0006 seconds)
+[Wed Sep 10 19:47:38 2025]Calling function: server_HTTP_response with arguments: (200, b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="UTF-8">\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\n  <title>Document</title>\n</head>\n<body>\n  dette er vores mandatory opgave\n</body>\n</html>', {'Content-Type': 'text/html'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+('127.0.0.1', 65277) - - [Wed Sep 10 19:47:38 2025] message resived: GET / HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+Cache-Control: max-age=0
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+('127.0.0.1', 65277) - - [Wed Sep 10 19:47:38 2025] connection closed
+('127.0.0.1', 65278) - - [Wed Sep 10 19:47:38 2025] connected
+('127.0.0.1', 65278) - - [Wed Sep 10 19:48:42 2025] message resived: 
+[Wed Sep 10 19:48:42 2025]Calling function: server_HTTP_response with arguments: (400, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0003 seconds)
+SERVER - - [Wed Sep 10 19:48:42 2025] Error: The resived request lenght to short or long!
+('127.0.0.1', 65278) - - [Wed Sep 10 19:48:42 2025] connection closed
+('127.0.0.1', 65279) - - [Wed Sep 10 19:48:42 2025] connected
+('127.0.0.1', 65279) - - [Wed Sep 10 19:48:42 2025] message resived: 
+[Wed Sep 10 19:48:42 2025]Calling function: server_HTTP_response with arguments: (400, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+SERVER - - [Wed Sep 10 19:48:42 2025] Error: The resived request lenght to short or long!
+('127.0.0.1', 65279) - - [Wed Sep 10 19:48:42 2025] connection closed
+('127.0.0.1', 65375) - - [Wed Sep 10 19:48:42 2025] connected
+('127.0.0.1', 65375) - - [Wed Sep 10 19:48:42 2025] message resived: GET / HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+Cache-Control: max-age=0
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+[Wed Sep 10 19:48:42 2025]Calling function: http_get_rel_path with arguments: ('/',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0008 seconds)
+[Wed Sep 10 19:48:42 2025]Calling function: server_HTTP_response with arguments: (200, b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="UTF-8">\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\n  <title>Document</title>\n</head>\n<body>\n  dette er vores mandatory opgave\n</body>\n</html>', {'Content-Type': 'text/html'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+('127.0.0.1', 65375) - - [Wed Sep 10 19:48:42 2025] message resived: GET / HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+Cache-Control: max-age=0
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+('127.0.0.1', 65375) - - [Wed Sep 10 19:48:42 2025] connection closed
+('127.0.0.1', 65376) - - [Wed Sep 10 19:48:42 2025] connected
+('127.0.0.1', 65376) - - [Wed Sep 10 19:48:48 2025] message resived: GET /test.html HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+[Wed Sep 10 19:48:48 2025]Calling function: http_get_rel_path with arguments: ('/test.html',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0006 seconds)
+[Wed Sep 10 19:48:48 2025]Calling function: server_HTTP_response with arguments: (200, b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="UTF-8">\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\n  <title>test</title>\n</head>\n<body>\n  this is test html\n</body>\n</html>', {'Content-Type': 'text/html'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+('127.0.0.1', 65376) - - [Wed Sep 10 19:48:48 2025] message resived: GET /test.html HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+('127.0.0.1', 65376) - - [Wed Sep 10 19:48:48 2025] connection closed
+('127.0.0.1', 65377) - - [Wed Sep 10 19:48:48 2025] connected
+('127.0.0.1', 65377) - - [Wed Sep 10 19:49:01 2025] message resived: GET /log.txt HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+[Wed Sep 10 19:49:01 2025]Calling function: http_get_rel_path with arguments: ('/log.txt',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0006 seconds)
+[Wed Sep 10 19:49:01 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+[Wed Sep 10 19:49:01 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+('127.0.0.1', 65377) - - [Wed Sep 10 19:49:01 2025] b'HTTP/1.1 404 Not Found\r\nDate: Wed, 10 Sep 2025 17:49:01 GMT\r\nServer: mandatsy_http_server/0.1\r\nContent-Length: 0\r\nConnection: close\r\n\r\n' 80
+[Wed Sep 10 19:49:01 2025]Calling function: server_HTTP_response with arguments: (200, b' - - [Tue Sep  9 12:23:44 2025] server is started.\r\n(\'127.0.0.1\', 49197) - - [Tue Sep  9 12:23:48 2025] connected\r\n(\'127.0.0.1\', 49197) - - [Tue Sep  9 12:23:48 2025] message resived: GET / HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nDNT: 1\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nSec-Purpose: prefetch;prerender\r\r\nPurpose: prefetch\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9,da;q=0.8,de;q=0.7\r\n[Tue Sep  9 12:23:48 2025]Calling function: http_get_rel_path with arguments: (\'/\',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0028 seconds)\r\n[Tue Sep  9 12:23:48 2025]Calling function: server_HTTP_response with arguments: (200, b\'<!DOCTYPE html>\\r\\n<html lang="en">\\r\\n<head>\\r\\n  <meta charset="UTF-8">\\r\\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\\r\\n  <title>Document</title>\\r\\n</head>\\r\\n<body>\\r\\n  dette er vores mandatory opgave\\r\\n</body>\\r\\n</html>\', {\'Content-Type\': \'text/html\'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0021 seconds)\r\n(\'127.0.0.1\', 49197) - - [Tue Sep  9 12:23:48 2025] message resived: GET / HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nDNT: 1\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nSec-Purpose: prefetch;prerender\r\r\nPurpose: prefetch\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9,da;q=0.8,de;q=0.7\r\n(\'127.0.0.1\', 49197) - - [Tue Sep  9 12:23:48 2025] connection closed\r\n(\'127.0.0.1\', 64771) - - [Tue Sep  9 12:23:48 2025] connected\r\n(\'127.0.0.1\', 64771) - - [Tue Sep  9 12:24:52 2025] message resived: \r\n[Tue Sep  9 12:24:52 2025]Calling function: server_HTTP_response with arguments: (400, b\'\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0036 seconds)\r\nSERVER - - [Tue Sep  9 12:24:52 2025] Error: The resived request lenght to short or long!\r\n(\'127.0.0.1\', 64771) - - [Tue Sep  9 12:24:52 2025] connection closed\r\n(\'127.0.0.1\', 59205) - - [Tue Sep  9 12:26:06 2025] connected\r\n(\'127.0.0.1\', 59205) - - [Tue Sep  9 12:26:06 2025] message resived: GET /test.html HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nDNT: 1\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9,da;q=0.8,de;q=0.7\r\n[Tue Sep  9 12:26:06 2025]Calling function: http_get_rel_path with arguments: (\'/test.html\',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0039 seconds)\r\n[Tue Sep  9 12:26:06 2025]Calling function: server_HTTP_response with arguments: (200, b\'<!DOCTYPE html>\\r\\n<html lang="en">\\r\\n<head>\\r\\n  <meta charset="UTF-8">\\r\\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\\r\\n  <title>test</title>\\r\\n</head>\\r\\n<body>\\r\\n  this is test html\\r\\n</body>\\r\\n</html>\', {\'Content-Type\': \'text/html\'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0029 seconds)\r\n(\'127.0.0.1\', 59205) - - [Tue Sep  9 12:26:06 2025] message resived: GET /test.html HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nDNT: 1\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9,da;q=0.8,de;q=0.7\r\n(\'127.0.0.1\', 59205) - - [Tue Sep  9 12:26:06 2025] connection closed\r\n(\'127.0.0.1\', 52163) - - [Tue Sep  9 12:26:06 2025] connected\r\n(\'127.0.0.1\', 52163) - - [Tue Sep  9 12:27:52 2025] message resived: \r\n[Tue Sep  9 12:27:52 2025]Calling function: server_HTTP_response with arguments: (400, b\'\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0020 seconds)\r\nSERVER - - [Tue Sep  9 12:27:52 2025] Error: The resived request lenght to short or long!\r\n(\'127.0.0.1\', 52163) - - [Tue Sep  9 12:27:52 2025] connection closed\r\n(\'127.0.0.1\', 62992) - - [Tue Sep  9 12:27:52 2025] connected\r\n(\'127.0.0.1\', 62992) - - [Tue Sep  9 12:27:52 2025] message resived: \r\n[Tue Sep  9 12:27:52 2025]Calling function: server_HTTP_response with arguments: (400, b\'\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0010 seconds)\r\nSERVER - - [Tue Sep  9 12:27:52 2025] Error: The resived request lenght to short or long!\r\n(\'127.0.0.1\', 62992) - - [Tue Sep  9 12:27:52 2025] connection closed\r\n(\'127.0.0.1\', 49874) - - [Tue Sep  9 12:28:01 2025] connected\r\n(\'127.0.0.1\', 49874) - - [Tue Sep  9 12:28:01 2025] message resived: GET /aqndet.html HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nDNT: 1\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9,da;q=0.8,de;q=0.7\r\n[Tue Sep  9 12:28:01 2025]Calling function: http_get_rel_path with arguments: (\'/aqndet.html\',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0020 seconds)\r\n[Tue Sep  9 12:28:01 2025]Calling function: server_HTTP_response with arguments: (404, b\'\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0020 seconds)\r\n[Tue Sep  9 12:28:01 2025]Calling function: server_HTTP_response with arguments: (404, b\'\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0030 seconds)\r\n(\'127.0.0.1\', 49874) - - [Tue Sep  9 12:28:01 2025] b\'HTTP/1.1 404 Not Found\\r\\nDate: Tue, 09 Sep 2025 10:28:01 GMT\\r\\nServer: mandatsy_http_server/0.1\\r\\nContent-Length: 0\\r\\nConnection: close\\r\\n\\r\\n\' 80\r\nSERVER - - [Tue Sep  9 12:28:01 2025] Error: [Errno 2] No such file or directory: \'aqndet.html\'!\r\n(\'127.0.0.1\', 49874) - - [Tue Sep  9 12:28:01 2025] connection closed\r\n(\'127.0.0.1\', 57892) - - [Tue Sep  9 12:28:01 2025] connected\r\n - - [Wed Sep 10 19:43:40 2025] server is started.\r\n(\'127.0.0.1\', 64981) - - [Wed Sep 10 19:43:54 2025] connected\r\n(\'127.0.0.1\', 64981) - - [Wed Sep 10 19:43:54 2025] message resived: GET / HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9\r\n[Wed Sep 10 19:43:54 2025]Calling function: http_get_rel_path with arguments: (\'/\',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0003 seconds)\r\n[Wed Sep 10 19:43:54 2025]Calling function: server_HTTP_response with arguments: (200, b\'<!DOCTYPE html>\\n<html lang="en">\\n<head>\\n  <meta charset="UTF-8">\\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\\n  <title>Document</title>\\n</head>\\n<body>\\n  dette er vores mandatory opgave\\n</body>\\n</html>\', {\'Content-Type\': \'text/html\'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\r\n(\'127.0.0.1\', 64981) - - [Wed Sep 10 19:43:54 2025] message resived: GET / HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9\r\n(\'127.0.0.1\', 64981) - - [Wed Sep 10 19:43:54 2025] connection closed\r\n(\'127.0.0.1\', 64982) - - [Wed Sep 10 19:43:54 2025] connected\r\n(\'127.0.0.1\', 64982) - - [Wed Sep 10 19:43:54 2025] message resived: GET /favicon.ico HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nsec-ch-ua-platform: "Windows"\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nAccept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8\r\r\nSec-Fetch-Site: same-origin\r\r\nSec-Fetch-Mode: no-cors\r\r\nSec-Fetch-Dest: image\r\r\nReferer: http://localhost:10000/\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9\r\n[Wed Sep 10 19:43:54 2025]Calling function: http_get_rel_path with arguments: (\'/favicon.ico\',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0006 seconds)\r\n[Wed Sep 10 19:43:54 2025]Calling function: server_HTTP_response with arguments: (404, b\'\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\r\n[Wed Sep 10 19:43:54 2025]Calling function: server_HTTP_response with arguments: (404, b\'\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\r\n(\'127.0.0.1\', 64982) - - [Wed Sep 10 19:43:54 2025] b\'HTTP/1.1 404 Not Found\\r\\nDate: Wed, 10 Sep 2025 17:43:54 GMT\\r\\nServer: mandatsy_http_server/0.1\\r\\nContent-Length: 0\\r\\nConnection: close\\r\\n\\r\\n\' 80\r\nSERVER - - [Wed Sep 10 19:43:54 2025] Error: [Errno 2] No such file or directory: \'favicon.ico\'!\r\n(\'127.0.0.1\', 64982) - - [Wed Sep 10 19:43:54 2025] connection closed\r\n(\'127.0.0.1\', 64983) - - [Wed Sep 10 19:43:54 2025] connected\r\n(\'127.0.0.1\', 64983) - - [Wed Sep 10 19:44:27 2025] connection closed\r\n - - [Wed Sep 10 19:46:50 2025] server is started.\r\n(\'127.0.0.1\', 65176) - - [Wed Sep 10 19:46:53 2025] connected\r\n(\'127.0.0.1\', 65176) - - [Wed Sep 10 19:46:53 2025] message resived: GET / HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nCache-Control: max-age=0\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9\r\n[Wed Sep 10 19:46:53 2025]Calling function: http_get_rel_path with arguments: (\'/\',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0006 seconds)\r\n[Wed Sep 10 19:46:53 2025]Calling function: server_HTTP_response with arguments: (200, b\'<!DOCTYPE html>\\n<html lang="en">\\n<head>\\n  <meta charset="UTF-8">\\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\\n  <title>Document</title>\\n</head>\\n<body>\\n  dette er vores mandatory opgave\\n</body>\\n</html>\', {\'Content-Type\': \'text/html\'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\r\n(\'127.0.0.1\', 65176) - - [Wed Sep 10 19:46:53 2025] message resived: GET / HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nCache-Control: max-age=0\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9\r\n(\'127.0.0.1\', 65176) - - [Wed Sep 10 19:46:53 2025] connection closed\r\n(\'127.0.0.1\', 65177) - - [Wed Sep 10 19:46:53 2025] connected\r\n(\'127.0.0.1\', 65177) - - [Wed Sep 10 19:47:15 2025] connection closed\r\n - - [Wed Sep 10 19:47:35 2025] server is started.\r\n(\'127.0.0.1\', 65277) - - [Wed Sep 10 19:47:38 2025] connected\r\n(\'127.0.0.1\', 65277) - - [Wed Sep 10 19:47:38 2025] message resived: GET / HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nCache-Control: max-age=0\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9\r\n[Wed Sep 10 19:47:38 2025]Calling function: http_get_rel_path with arguments: (\'/\',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0006 seconds)\r\n[Wed Sep 10 19:47:38 2025]Calling function: server_HTTP_response with arguments: (200, b\'<!DOCTYPE html>\\n<html lang="en">\\n<head>\\n  <meta charset="UTF-8">\\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\\n  <title>Document</title>\\n</head>\\n<body>\\n  dette er vores mandatory opgave\\n</body>\\n</html>\', {\'Content-Type\': \'text/html\'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\r\n(\'127.0.0.1\', 65277) - - [Wed Sep 10 19:47:38 2025] message resived: GET / HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nCache-Control: max-age=0\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9\r\n(\'127.0.0.1\', 65277) - - [Wed Sep 10 19:47:38 2025] connection closed\r\n(\'127.0.0.1\', 65278) - - [Wed Sep 10 19:47:38 2025] connected\r\n(\'127.0.0.1\', 65278) - - [Wed Sep 10 19:48:42 2025] message resived: \r\n[Wed Sep 10 19:48:42 2025]Calling function: server_HTTP_response with arguments: (400, b\'\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0003 seconds)\r\nSERVER - - [Wed Sep 10 19:48:42 2025] Error: The resived request lenght to short or long!\r\n(\'127.0.0.1\', 65278) - - [Wed Sep 10 19:48:42 2025] connection closed\r\n(\'127.0.0.1\', 65279) - - [Wed Sep 10 19:48:42 2025] connected\r\n(\'127.0.0.1\', 65279) - - [Wed Sep 10 19:48:42 2025] message resived: \r\n[Wed Sep 10 19:48:42 2025]Calling function: server_HTTP_response with arguments: (400, b\'\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\r\nSERVER - - [Wed Sep 10 19:48:42 2025] Error: The resived request lenght to short or long!\r\n(\'127.0.0.1\', 65279) - - [Wed Sep 10 19:48:42 2025] connection closed\r\n(\'127.0.0.1\', 65375) - - [Wed Sep 10 19:48:42 2025] connected\r\n(\'127.0.0.1\', 65375) - - [Wed Sep 10 19:48:42 2025] message resived: GET / HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nCache-Control: max-age=0\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9\r\n[Wed Sep 10 19:48:42 2025]Calling function: http_get_rel_path with arguments: (\'/\',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0008 seconds)\r\n[Wed Sep 10 19:48:42 2025]Calling function: server_HTTP_response with arguments: (200, b\'<!DOCTYPE html>\\n<html lang="en">\\n<head>\\n  <meta charset="UTF-8">\\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\\n  <title>Document</title>\\n</head>\\n<body>\\n  dette er vores mandatory opgave\\n</body>\\n</html>\', {\'Content-Type\': \'text/html\'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\r\n(\'127.0.0.1\', 65375) - - [Wed Sep 10 19:48:42 2025] message resived: GET / HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nCache-Control: max-age=0\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9\r\n(\'127.0.0.1\', 65375) - - [Wed Sep 10 19:48:42 2025] connection closed\r\n(\'127.0.0.1\', 65376) - - [Wed Sep 10 19:48:42 2025] connected\r\n(\'127.0.0.1\', 65376) - - [Wed Sep 10 19:48:48 2025] message resived: GET /test.html HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9\r\n[Wed Sep 10 19:48:48 2025]Calling function: http_get_rel_path with arguments: (\'/test.html\',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0006 seconds)\r\n[Wed Sep 10 19:48:48 2025]Calling function: server_HTTP_response with arguments: (200, b\'<!DOCTYPE html>\\n<html lang="en">\\n<head>\\n  <meta charset="UTF-8">\\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\\n  <title>test</title>\\n</head>\\n<body>\\n  this is test html\\n</body>\\n</html>\', {\'Content-Type\': \'text/html\'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\r\n(\'127.0.0.1\', 65376) - - [Wed Sep 10 19:48:48 2025] message resived: GET /test.html HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9\r\n(\'127.0.0.1\', 65376) - - [Wed Sep 10 19:48:48 2025] connection closed\r\n(\'127.0.0.1\', 65377) - - [Wed Sep 10 19:48:48 2025] connected\r\n(\'127.0.0.1\', 65377) - - [Wed Sep 10 19:49:01 2025] message resived: GET /log.txt HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9\r\n[Wed Sep 10 19:49:01 2025]Calling function: http_get_rel_path with arguments: (\'/log.txt\',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0006 seconds)\r\n[Wed Sep 10 19:49:01 2025]Calling function: server_HTTP_response with arguments: (404, b\'\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\r\n[Wed Sep 10 19:49:01 2025]Calling function: server_HTTP_response with arguments: (404, b\'\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\r\n(\'127.0.0.1\', 65377) - - [Wed Sep 10 19:49:01 2025] b\'HTTP/1.1 404 Not Found\\r\\nDate: Wed, 10 Sep 2025 17:49:01 GMT\\r\\nServer: mandatsy_http_server/0.1\\r\\nContent-Length: 0\\r\\nConnection: close\\r\\n\\r\\n\' 80\r\n', {'Content-Type': 'text/html'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0007 seconds)
+('127.0.0.1', 65377) - - [Wed Sep 10 19:49:01 2025] message resived: GET /log.txt HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+('127.0.0.1', 65377) - - [Wed Sep 10 19:49:01 2025] connection closed
+('127.0.0.1', 65385) - - [Wed Sep 10 19:49:01 2025] connected
+('127.0.0.1', 65385) - - [Wed Sep 10 19:50:09 2025] message resived: 
+[Wed Sep 10 19:50:09 2025]Calling function: server_HTTP_response with arguments: (400, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0003 seconds)
+SERVER - - [Wed Sep 10 19:50:09 2025] Error: The resived request lenght to short or long!
+('127.0.0.1', 65385) - - [Wed Sep 10 19:50:09 2025] connection closed
+ - - [Wed Sep 10 22:26:28 2025] server is started.
+('127.0.0.1', 57730) - - [Wed Sep 10 22:26:36 2025] connected
+('127.0.0.1', 57730) - - [Wed Sep 10 22:26:36 2025] message resived: GET / HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+[Wed Sep 10 22:26:36 2025]Calling function: http_get_rel_path with arguments: ('/',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0002 seconds)
+[Wed Sep 10 22:26:36 2025]Calling function: server_HTTP_response with arguments: (200, b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="UTF-8">\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\n  <title>Document</title>\n</head>\n<body>\n  dette er vores mandatory opgave\n</body>\n</html>', {'Content-Type': 'text/html'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0003 seconds)
+('127.0.0.1', 57730) - - [Wed Sep 10 22:26:36 2025] message resived: GET / HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+('127.0.0.1', 57730) - - [Wed Sep 10 22:26:36 2025] connection closed
+('127.0.0.1', 57731) - - [Wed Sep 10 22:26:36 2025] connected
+('127.0.0.1', 57731) - - [Wed Sep 10 22:26:39 2025] message resived: GET /awdawd HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+[Wed Sep 10 22:26:39 2025]Calling function: http_get_rel_path with arguments: ('/awdawd',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0003 seconds)
+[Wed Sep 10 22:26:39 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+[Wed Sep 10 22:26:39 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+('127.0.0.1', 57731) - - [Wed Sep 10 22:26:39 2025] b'HTTP/1.1 404 Not Found\r\nDate: Wed, 10 Sep 2025 20:26:39 GMT\r\nServer: mandatory_http_server/0.1\r\nContent-Length: 0\r\nConnection: close\r\n\r\n' 80
+SERVER - - [Wed Sep 10 22:26:39 2025] Error: [Errno 2] No such file or directory: 'awdawd'!
+('127.0.0.1', 57731) - - [Wed Sep 10 22:26:39 2025] connection closed
+('127.0.0.1', 57732) - - [Wed Sep 10 22:26:39 2025] connected
+('127.0.0.1', 57732) - - [Wed Sep 10 22:26:43 2025] message resived: GET /awdawd.http HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+[Wed Sep 10 22:26:43 2025]Calling function: http_get_rel_path with arguments: ('/awdawd.http',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0009 seconds)
+[Wed Sep 10 22:26:43 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+[Wed Sep 10 22:26:43 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+('127.0.0.1', 57732) - - [Wed Sep 10 22:26:43 2025] b'HTTP/1.1 404 Not Found\r\nDate: Wed, 10 Sep 2025 20:26:43 GMT\r\nServer: mandatory_http_server/0.1\r\nContent-Length: 0\r\nConnection: close\r\n\r\n' 80
+SERVER - - [Wed Sep 10 22:26:43 2025] Error: [Errno 2] No such file or directory: 'awdawd.http'!
+('127.0.0.1', 57732) - - [Wed Sep 10 22:26:43 2025] connection closed
+('127.0.0.1', 57744) - - [Wed Sep 10 22:26:43 2025] connected
+('127.0.0.1', 57744) - - [Wed Sep 10 22:27:03 2025] message resived: GET /log.txt HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+[Wed Sep 10 22:27:03 2025]Calling function: http_get_rel_path with arguments: ('/log.txt',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0002 seconds)
+[Wed Sep 10 22:27:03 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+[Wed Sep 10 22:27:03 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+('127.0.0.1', 57744) - - [Wed Sep 10 22:27:03 2025] b'HTTP/1.1 404 Not Found\r\nDate: Wed, 10 Sep 2025 20:27:03 GMT\r\nServer: mandatory_http_server/0.1\r\nContent-Length: 0\r\nConnection: close\r\n\r\n' 80
+[Wed Sep 10 22:27:03 2025]Calling function: server_HTTP_response with arguments: (200, b' - - [Tue Sep  9 12:23:44 2025] server is started.\r\n(\'127.0.0.1\', 49197) - - [Tue Sep  9 12:23:48 2025] connected\r\n(\'127.0.0.1\', 49197) - - [Tue Sep  9 12:23:48 2025] message resived: GET / HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nDNT: 1\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nSec-Purpose: prefetch;prerender\r\r\nPurpose: prefetch\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9,da;q=0.8,de;q=0.7\r\n[Tue Sep  9 12:23:48 2025]Calling function: http_get_rel_path with arguments: (\'/\',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0028 seconds)\r\n[Tue Sep  9 12:23:48 2025]Calling function: server_HTTP_response with arguments: (200, b\'<!DOCTYPE html>\\r\\n<html lang="en">\\r\\n<head>\\r\\n  <meta charset="UTF-8">\\r\\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\\r\\n  <title>Document</title>\\r\\n</head>\\r\\n<body>\\r\\n  dette er vores mandatory opgave\\r\\n</body>\\r\\n</html>\', {\'Content-Type\': \'text/html\'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0021 seconds)\r\n(\'127.0.0.1\', 49197) - - [Tue Sep  9 12:23:48 2025] message resived: GET / HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nDNT: 1\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nSec-Purpose: prefetch;prerender\r\r\nPurpose: prefetch\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9,da;q=0.8,de;q=0.7\r\n(\'127.0.0.1\', 49197) - - [Tue Sep  9 12:23:48 2025] connection closed\r\n(\'127.0.0.1\', 64771) - - [Tue Sep  9 12:23:48 2025] connected\r\n(\'127.0.0.1\', 64771) - - [Tue Sep  9 12:24:52 2025] message resived: \r\n[Tue Sep  9 12:24:52 2025]Calling function: server_HTTP_response with arguments: (400, b\'\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0036 seconds)\r\nSERVER - - [Tue Sep  9 12:24:52 2025] Error: The resived request lenght to short or long!\r\n(\'127.0.0.1\', 64771) - - [Tue Sep  9 12:24:52 2025] connection closed\r\n(\'127.0.0.1\', 59205) - - [Tue Sep  9 12:26:06 2025] connected\r\n(\'127.0.0.1\', 59205) - - [Tue Sep  9 12:26:06 2025] message resived: GET /test.html HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nDNT: 1\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9,da;q=0.8,de;q=0.7\r\n[Tue Sep  9 12:26:06 2025]Calling function: http_get_rel_path with arguments: (\'/test.html\',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0039 seconds)\r\n[Tue Sep  9 12:26:06 2025]Calling function: server_HTTP_response with arguments: (200, b\'<!DOCTYPE html>\\r\\n<html lang="en">\\r\\n<head>\\r\\n  <meta charset="UTF-8">\\r\\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\\r\\n  <title>test</title>\\r\\n</head>\\r\\n<body>\\r\\n  this is test html\\r\\n</body>\\r\\n</html>\', {\'Content-Type\': \'text/html\'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0029 seconds)\r\n(\'127.0.0.1\', 59205) - - [Tue Sep  9 12:26:06 2025] message resived: GET /test.html HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nDNT: 1\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9,da;q=0.8,de;q=0.7\r\n(\'127.0.0.1\', 59205) - - [Tue Sep  9 12:26:06 2025] connection closed\r\n(\'127.0.0.1\', 52163) - - [Tue Sep  9 12:26:06 2025] connected\r\n(\'127.0.0.1\', 52163) - - [Tue Sep  9 12:27:52 2025] message resived: \r\n[Tue Sep  9 12:27:52 2025]Calling function: server_HTTP_response with arguments: (400, b\'\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0020 seconds)\r\nSERVER - - [Tue Sep  9 12:27:52 2025] Error: The resived request lenght to short or long!\r\n(\'127.0.0.1\', 52163) - - [Tue Sep  9 12:27:52 2025] connection closed\r\n(\'127.0.0.1\', 62992) - - [Tue Sep  9 12:27:52 2025] connected\r\n(\'127.0.0.1\', 62992) - - [Tue Sep  9 12:27:52 2025] message resived: \r\n[Tue Sep  9 12:27:52 2025]Calling function: server_HTTP_response with arguments: (400, b\'\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0010 seconds)\r\nSERVER - - [Tue Sep  9 12:27:52 2025] Error: The resived request lenght to short or long!\r\n(\'127.0.0.1\', 62992) - - [Tue Sep  9 12:27:52 2025] connection closed\r\n(\'127.0.0.1\', 49874) - - [Tue Sep  9 12:28:01 2025] connected\r\n(\'127.0.0.1\', 49874) - - [Tue Sep  9 12:28:01 2025] message resived: GET /aqndet.html HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nDNT: 1\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9,da;q=0.8,de;q=0.7\r\n[Tue Sep  9 12:28:01 2025]Calling function: http_get_rel_path with arguments: (\'/aqndet.html\',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0020 seconds)\r\n[Tue Sep  9 12:28:01 2025]Calling function: server_HTTP_response with arguments: (404, b\'\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0020 seconds)\r\n[Tue Sep  9 12:28:01 2025]Calling function: server_HTTP_response with arguments: (404, b\'\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0030 seconds)\r\n(\'127.0.0.1\', 49874) - - [Tue Sep  9 12:28:01 2025] b\'HTTP/1.1 404 Not Found\\r\\nDate: Tue, 09 Sep 2025 10:28:01 GMT\\r\\nServer: mandatsy_http_server/0.1\\r\\nContent-Length: 0\\r\\nConnection: close\\r\\n\\r\\n\' 80\r\nSERVER - - [Tue Sep  9 12:28:01 2025] Error: [Errno 2] No such file or directory: \'aqndet.html\'!\r\n(\'127.0.0.1\', 49874) - - [Tue Sep  9 12:28:01 2025] connection closed\r\n(\'127.0.0.1\', 57892) - - [Tue Sep  9 12:28:01 2025] connected\r\n - - [Wed Sep 10 19:43:40 2025] server is started.\r\n(\'127.0.0.1\', 64981) - - [Wed Sep 10 19:43:54 2025] connected\r\n(\'127.0.0.1\', 64981) - - [Wed Sep 10 19:43:54 2025] message resived: GET / HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9\r\n[Wed Sep 10 19:43:54 2025]Calling function: http_get_rel_path with arguments: (\'/\',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0003 seconds)\r\n[Wed Sep 10 19:43:54 2025]Calling function: server_HTTP_response with arguments: (200, b\'<!DOCTYPE html>\\n<html lang="en">\\n<head>\\n  <meta charset="UTF-8">\\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\\n  <title>Document</title>\\n</head>\\n<body>\\n  dette er vores mandatory opgave\\n</body>\\n</html>\', {\'Content-Type\': \'text/html\'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\r\n(\'127.0.0.1\', 64981) - - [Wed Sep 10 19:43:54 2025] message resived: GET / HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9\r\n(\'127.0.0.1\', 64981) - - [Wed Sep 10 19:43:54 2025] connection closed\r\n(\'127.0.0.1\', 64982) - - [Wed Sep 10 19:43:54 2025] connected\r\n(\'127.0.0.1\', 64982) - - [Wed Sep 10 19:43:54 2025] message resived: GET /favicon.ico HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nsec-ch-ua-platform: "Windows"\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nAccept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8\r\r\nSec-Fetch-Site: same-origin\r\r\nSec-Fetch-Mode: no-cors\r\r\nSec-Fetch-Dest: image\r\r\nReferer: http://localhost:10000/\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9\r\n[Wed Sep 10 19:43:54 2025]Calling function: http_get_rel_path with arguments: (\'/favicon.ico\',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0006 seconds)\r\n[Wed Sep 10 19:43:54 2025]Calling function: server_HTTP_response with arguments: (404, b\'\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\r\n[Wed Sep 10 19:43:54 2025]Calling function: server_HTTP_response with arguments: (404, b\'\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\r\n(\'127.0.0.1\', 64982) - - [Wed Sep 10 19:43:54 2025] b\'HTTP/1.1 404 Not Found\\r\\nDate: Wed, 10 Sep 2025 17:43:54 GMT\\r\\nServer: mandatsy_http_server/0.1\\r\\nContent-Length: 0\\r\\nConnection: close\\r\\n\\r\\n\' 80\r\nSERVER - - [Wed Sep 10 19:43:54 2025] Error: [Errno 2] No such file or directory: \'favicon.ico\'!\r\n(\'127.0.0.1\', 64982) - - [Wed Sep 10 19:43:54 2025] connection closed\r\n(\'127.0.0.1\', 64983) - - [Wed Sep 10 19:43:54 2025] connected\r\n(\'127.0.0.1\', 64983) - - [Wed Sep 10 19:44:27 2025] connection closed\r\n - - [Wed Sep 10 19:46:50 2025] server is started.\r\n(\'127.0.0.1\', 65176) - - [Wed Sep 10 19:46:53 2025] connected\r\n(\'127.0.0.1\', 65176) - - [Wed Sep 10 19:46:53 2025] message resived: GET / HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nCache-Control: max-age=0\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9\r\n[Wed Sep 10 19:46:53 2025]Calling function: http_get_rel_path with arguments: (\'/\',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0006 seconds)\r\n[Wed Sep 10 19:46:53 2025]Calling function: server_HTTP_response with arguments: (200, b\'<!DOCTYPE html>\\n<html lang="en">\\n<head>\\n  <meta charset="UTF-8">\\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\\n  <title>Document</title>\\n</head>\\n<body>\\n  dette er vores mandatory opgave\\n</body>\\n</html>\', {\'Content-Type\': \'text/html\'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\r\n(\'127.0.0.1\', 65176) - - [Wed Sep 10 19:46:53 2025] message resived: GET / HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nCache-Control: max-age=0\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9\r\n(\'127.0.0.1\', 65176) - - [Wed Sep 10 19:46:53 2025] connection closed\r\n(\'127.0.0.1\', 65177) - - [Wed Sep 10 19:46:53 2025] connected\r\n(\'127.0.0.1\', 65177) - - [Wed Sep 10 19:47:15 2025] connection closed\r\n - - [Wed Sep 10 19:47:35 2025] server is started.\r\n(\'127.0.0.1\', 65277) - - [Wed Sep 10 19:47:38 2025] connected\r\n(\'127.0.0.1\', 65277) - - [Wed Sep 10 19:47:38 2025] message resived: GET / HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nCache-Control: max-age=0\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9\r\n[Wed Sep 10 19:47:38 2025]Calling function: http_get_rel_path with arguments: (\'/\',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0006 seconds)\r\n[Wed Sep 10 19:47:38 2025]Calling function: server_HTTP_response with arguments: (200, b\'<!DOCTYPE html>\\n<html lang="en">\\n<head>\\n  <meta charset="UTF-8">\\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\\n  <title>Document</title>\\n</head>\\n<body>\\n  dette er vores mandatory opgave\\n</body>\\n</html>\', {\'Content-Type\': \'text/html\'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\r\n(\'127.0.0.1\', 65277) - - [Wed Sep 10 19:47:38 2025] message resived: GET / HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nCache-Control: max-age=0\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9\r\n(\'127.0.0.1\', 65277) - - [Wed Sep 10 19:47:38 2025] connection closed\r\n(\'127.0.0.1\', 65278) - - [Wed Sep 10 19:47:38 2025] connected\r\n(\'127.0.0.1\', 65278) - - [Wed Sep 10 19:48:42 2025] message resived: \r\n[Wed Sep 10 19:48:42 2025]Calling function: server_HTTP_response with arguments: (400, b\'\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0003 seconds)\r\nSERVER - - [Wed Sep 10 19:48:42 2025] Error: The resived request lenght to short or long!\r\n(\'127.0.0.1\', 65278) - - [Wed Sep 10 19:48:42 2025] connection closed\r\n(\'127.0.0.1\', 65279) - - [Wed Sep 10 19:48:42 2025] connected\r\n(\'127.0.0.1\', 65279) - - [Wed Sep 10 19:48:42 2025] message resived: \r\n[Wed Sep 10 19:48:42 2025]Calling function: server_HTTP_response with arguments: (400, b\'\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\r\nSERVER - - [Wed Sep 10 19:48:42 2025] Error: The resived request lenght to short or long!\r\n(\'127.0.0.1\', 65279) - - [Wed Sep 10 19:48:42 2025] connection closed\r\n(\'127.0.0.1\', 65375) - - [Wed Sep 10 19:48:42 2025] connected\r\n(\'127.0.0.1\', 65375) - - [Wed Sep 10 19:48:42 2025] message resived: GET / HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nCache-Control: max-age=0\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9\r\n[Wed Sep 10 19:48:42 2025]Calling function: http_get_rel_path with arguments: (\'/\',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0008 seconds)\r\n[Wed Sep 10 19:48:42 2025]Calling function: server_HTTP_response with arguments: (200, b\'<!DOCTYPE html>\\n<html lang="en">\\n<head>\\n  <meta charset="UTF-8">\\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\\n  <title>Document</title>\\n</head>\\n<body>\\n  dette er vores mandatory opgave\\n</body>\\n</html>\', {\'Content-Type\': \'text/html\'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\r\n(\'127.0.0.1\', 65375) - - [Wed Sep 10 19:48:42 2025] message resived: GET / HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nCache-Control: max-age=0\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9\r\n(\'127.0.0.1\', 65375) - - [Wed Sep 10 19:48:42 2025] connection closed\r\n(\'127.0.0.1\', 65376) - - [Wed Sep 10 19:48:42 2025] connected\r\n(\'127.0.0.1\', 65376) - - [Wed Sep 10 19:48:48 2025] message resived: GET /test.html HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9\r\n[Wed Sep 10 19:48:48 2025]Calling function: http_get_rel_path with arguments: (\'/test.html\',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0006 seconds)\r\n[Wed Sep 10 19:48:48 2025]Calling function: server_HTTP_response with arguments: (200, b\'<!DOCTYPE html>\\n<html lang="en">\\n<head>\\n  <meta charset="UTF-8">\\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\\n  <title>test</title>\\n</head>\\n<body>\\n  this is test html\\n</body>\\n</html>\', {\'Content-Type\': \'text/html\'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\r\n(\'127.0.0.1\', 65376) - - [Wed Sep 10 19:48:48 2025] message resived: GET /test.html HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9\r\n(\'127.0.0.1\', 65376) - - [Wed Sep 10 19:48:48 2025] connection closed\r\n(\'127.0.0.1\', 65377) - - [Wed Sep 10 19:48:48 2025] connected\r\n(\'127.0.0.1\', 65377) - - [Wed Sep 10 19:49:01 2025] message resived: GET /log.txt HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9\r\n[Wed Sep 10 19:49:01 2025]Calling function: http_get_rel_path with arguments: (\'/log.txt\',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0006 seconds)\r\n[Wed Sep 10 19:49:01 2025]Calling function: server_HTTP_response with arguments: (404, b\'\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\r\n[Wed Sep 10 19:49:01 2025]Calling function: server_HTTP_response with arguments: (404, b\'\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\r\n(\'127.0.0.1\', 65377) - - [Wed Sep 10 19:49:01 2025] b\'HTTP/1.1 404 Not Found\\r\\nDate: Wed, 10 Sep 2025 17:49:01 GMT\\r\\nServer: mandatsy_http_server/0.1\\r\\nContent-Length: 0\\r\\nConnection: close\\r\\n\\r\\n\' 80\r\n[Wed Sep 10 19:49:01 2025]Calling function: server_HTTP_response with arguments: (200, b\' - - [Tue Sep  9 12:23:44 2025] server is started.\\r\\n(\\\'127.0.0.1\\\', 49197) - - [Tue Sep  9 12:23:48 2025] connected\\r\\n(\\\'127.0.0.1\\\', 49197) - - [Tue Sep  9 12:23:48 2025] message resived: GET / HTTP/1.1\\r\\r\\nHost: localhost:10000\\r\\r\\nConnection: keep-alive\\r\\r\\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\\r\\r\\nsec-ch-ua-mobile: ?0\\r\\r\\nsec-ch-ua-platform: "Windows"\\r\\r\\nDNT: 1\\r\\r\\nUpgrade-Insecure-Requests: 1\\r\\r\\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\\r\\r\\nSec-Purpose: prefetch;prerender\\r\\r\\nPurpose: prefetch\\r\\r\\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\\r\\r\\nSec-Fetch-Site: none\\r\\r\\nSec-Fetch-Mode: navigate\\r\\r\\nSec-Fetch-User: ?1\\r\\r\\nSec-Fetch-Dest: document\\r\\r\\nAccept-Encoding: gzip, deflate, br, zstd\\r\\r\\nAccept-Language: en-US,en;q=0.9,da;q=0.8,de;q=0.7\\r\\n[Tue Sep  9 12:23:48 2025]Calling function: http_get_rel_path with arguments: (\\\'/\\\',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0028 seconds)\\r\\n[Tue Sep  9 12:23:48 2025]Calling function: server_HTTP_response with arguments: (200, b\\\'<!DOCTYPE html>\\\\r\\\\n<html lang="en">\\\\r\\\\n<head>\\\\r\\\\n  <meta charset="UTF-8">\\\\r\\\\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\\\\r\\\\n  <title>Document</title>\\\\r\\\\n</head>\\\\r\\\\n<body>\\\\r\\\\n  dette er vores mandatory opgave\\\\r\\\\n</body>\\\\r\\\\n</html>\\\', {\\\'Content-Type\\\': \\\'text/html\\\'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0021 seconds)\\r\\n(\\\'127.0.0.1\\\', 49197) - - [Tue Sep  9 12:23:48 2025] message resived: GET / HTTP/1.1\\r\\r\\nHost: localhost:10000\\r\\r\\nConnection: keep-alive\\r\\r\\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\\r\\r\\nsec-ch-ua-mobile: ?0\\r\\r\\nsec-ch-ua-platform: "Windows"\\r\\r\\nDNT: 1\\r\\r\\nUpgrade-Insecure-Requests: 1\\r\\r\\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\\r\\r\\nSec-Purpose: prefetch;prerender\\r\\r\\nPurpose: prefetch\\r\\r\\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\\r\\r\\nSec-Fetch-Site: none\\r\\r\\nSec-Fetch-Mode: navigate\\r\\r\\nSec-Fetch-User: ?1\\r\\r\\nSec-Fetch-Dest: document\\r\\r\\nAccept-Encoding: gzip, deflate, br, zstd\\r\\r\\nAccept-Language: en-US,en;q=0.9,da;q=0.8,de;q=0.7\\r\\n(\\\'127.0.0.1\\\', 49197) - - [Tue Sep  9 12:23:48 2025] connection closed\\r\\n(\\\'127.0.0.1\\\', 64771) - - [Tue Sep  9 12:23:48 2025] connected\\r\\n(\\\'127.0.0.1\\\', 64771) - - [Tue Sep  9 12:24:52 2025] message resived: \\r\\n[Tue Sep  9 12:24:52 2025]Calling function: server_HTTP_response with arguments: (400, b\\\'\\\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0036 seconds)\\r\\nSERVER - - [Tue Sep  9 12:24:52 2025] Error: The resived request lenght to short or long!\\r\\n(\\\'127.0.0.1\\\', 64771) - - [Tue Sep  9 12:24:52 2025] connection closed\\r\\n(\\\'127.0.0.1\\\', 59205) - - [Tue Sep  9 12:26:06 2025] connected\\r\\n(\\\'127.0.0.1\\\', 59205) - - [Tue Sep  9 12:26:06 2025] message resived: GET /test.html HTTP/1.1\\r\\r\\nHost: localhost:10000\\r\\r\\nConnection: keep-alive\\r\\r\\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\\r\\r\\nsec-ch-ua-mobile: ?0\\r\\r\\nsec-ch-ua-platform: "Windows"\\r\\r\\nDNT: 1\\r\\r\\nUpgrade-Insecure-Requests: 1\\r\\r\\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\\r\\r\\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\\r\\r\\nSec-Fetch-Site: none\\r\\r\\nSec-Fetch-Mode: navigate\\r\\r\\nSec-Fetch-User: ?1\\r\\r\\nSec-Fetch-Dest: document\\r\\r\\nAccept-Encoding: gzip, deflate, br, zstd\\r\\r\\nAccept-Language: en-US,en;q=0.9,da;q=0.8,de;q=0.7\\r\\n[Tue Sep  9 12:26:06 2025]Calling function: http_get_rel_path with arguments: (\\\'/test.html\\\',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0039 seconds)\\r\\n[Tue Sep  9 12:26:06 2025]Calling function: server_HTTP_response with arguments: (200, b\\\'<!DOCTYPE html>\\\\r\\\\n<html lang="en">\\\\r\\\\n<head>\\\\r\\\\n  <meta charset="UTF-8">\\\\r\\\\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\\\\r\\\\n  <title>test</title>\\\\r\\\\n</head>\\\\r\\\\n<body>\\\\r\\\\n  this is test html\\\\r\\\\n</body>\\\\r\\\\n</html>\\\', {\\\'Content-Type\\\': \\\'text/html\\\'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0029 seconds)\\r\\n(\\\'127.0.0.1\\\', 59205) - - [Tue Sep  9 12:26:06 2025] message resived: GET /test.html HTTP/1.1\\r\\r\\nHost: localhost:10000\\r\\r\\nConnection: keep-alive\\r\\r\\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\\r\\r\\nsec-ch-ua-mobile: ?0\\r\\r\\nsec-ch-ua-platform: "Windows"\\r\\r\\nDNT: 1\\r\\r\\nUpgrade-Insecure-Requests: 1\\r\\r\\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\\r\\r\\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\\r\\r\\nSec-Fetch-Site: none\\r\\r\\nSec-Fetch-Mode: navigate\\r\\r\\nSec-Fetch-User: ?1\\r\\r\\nSec-Fetch-Dest: document\\r\\r\\nAccept-Encoding: gzip, deflate, br, zstd\\r\\r\\nAccept-Language: en-US,en;q=0.9,da;q=0.8,de;q=0.7\\r\\n(\\\'127.0.0.1\\\', 59205) - - [Tue Sep  9 12:26:06 2025] connection closed\\r\\n(\\\'127.0.0.1\\\', 52163) - - [Tue Sep  9 12:26:06 2025] connected\\r\\n(\\\'127.0.0.1\\\', 52163) - - [Tue Sep  9 12:27:52 2025] message resived: \\r\\n[Tue Sep  9 12:27:52 2025]Calling function: server_HTTP_response with arguments: (400, b\\\'\\\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0020 seconds)\\r\\nSERVER - - [Tue Sep  9 12:27:52 2025] Error: The resived request lenght to short or long!\\r\\n(\\\'127.0.0.1\\\', 52163) - - [Tue Sep  9 12:27:52 2025] connection closed\\r\\n(\\\'127.0.0.1\\\', 62992) - - [Tue Sep  9 12:27:52 2025] connected\\r\\n(\\\'127.0.0.1\\\', 62992) - - [Tue Sep  9 12:27:52 2025] message resived: \\r\\n[Tue Sep  9 12:27:52 2025]Calling function: server_HTTP_response with arguments: (400, b\\\'\\\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0010 seconds)\\r\\nSERVER - - [Tue Sep  9 12:27:52 2025] Error: The resived request lenght to short or long!\\r\\n(\\\'127.0.0.1\\\', 62992) - - [Tue Sep  9 12:27:52 2025] connection closed\\r\\n(\\\'127.0.0.1\\\', 49874) - - [Tue Sep  9 12:28:01 2025] connected\\r\\n(\\\'127.0.0.1\\\', 49874) - - [Tue Sep  9 12:28:01 2025] message resived: GET /aqndet.html HTTP/1.1\\r\\r\\nHost: localhost:10000\\r\\r\\nConnection: keep-alive\\r\\r\\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\\r\\r\\nsec-ch-ua-mobile: ?0\\r\\r\\nsec-ch-ua-platform: "Windows"\\r\\r\\nDNT: 1\\r\\r\\nUpgrade-Insecure-Requests: 1\\r\\r\\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\\r\\r\\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\\r\\r\\nSec-Fetch-Site: none\\r\\r\\nSec-Fetch-Mode: navigate\\r\\r\\nSec-Fetch-User: ?1\\r\\r\\nSec-Fetch-Dest: document\\r\\r\\nAccept-Encoding: gzip, deflate, br, zstd\\r\\r\\nAccept-Language: en-US,en;q=0.9,da;q=0.8,de;q=0.7\\r\\n[Tue Sep  9 12:28:01 2025]Calling function: http_get_rel_path with arguments: (\\\'/aqndet.html\\\',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0020 seconds)\\r\\n[Tue Sep  9 12:28:01 2025]Calling function: server_HTTP_response with arguments: (404, b\\\'\\\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0020 seconds)\\r\\n[Tue Sep  9 12:28:01 2025]Calling function: server_HTTP_response with arguments: (404, b\\\'\\\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0030 seconds)\\r\\n(\\\'127.0.0.1\\\', 49874) - - [Tue Sep  9 12:28:01 2025] b\\\'HTTP/1.1 404 Not Found\\\\r\\\\nDate: Tue, 09 Sep 2025 10:28:01 GMT\\\\r\\\\nServer: mandatsy_http_server/0.1\\\\r\\\\nContent-Length: 0\\\\r\\\\nConnection: close\\\\r\\\\n\\\\r\\\\n\\\' 80\\r\\nSERVER - - [Tue Sep  9 12:28:01 2025] Error: [Errno 2] No such file or directory: \\\'aqndet.html\\\'!\\r\\n(\\\'127.0.0.1\\\', 49874) - - [Tue Sep  9 12:28:01 2025] connection closed\\r\\n(\\\'127.0.0.1\\\', 57892) - - [Tue Sep  9 12:28:01 2025] connected\\r\\n - - [Wed Sep 10 19:43:40 2025] server is started.\\r\\n(\\\'127.0.0.1\\\', 64981) - - [Wed Sep 10 19:43:54 2025] connected\\r\\n(\\\'127.0.0.1\\\', 64981) - - [Wed Sep 10 19:43:54 2025] message resived: GET / HTTP/1.1\\r\\r\\nHost: localhost:10000\\r\\r\\nConnection: keep-alive\\r\\r\\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\\r\\r\\nsec-ch-ua-mobile: ?0\\r\\r\\nsec-ch-ua-platform: "Windows"\\r\\r\\nUpgrade-Insecure-Requests: 1\\r\\r\\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\\r\\r\\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\\r\\r\\nSec-Fetch-Site: none\\r\\r\\nSec-Fetch-Mode: navigate\\r\\r\\nSec-Fetch-User: ?1\\r\\r\\nSec-Fetch-Dest: document\\r\\r\\nAccept-Encoding: gzip, deflate, br, zstd\\r\\r\\nAccept-Language: en-US,en;q=0.9\\r\\n[Wed Sep 10 19:43:54 2025]Calling function: http_get_rel_path with arguments: (\\\'/\\\',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0003 seconds)\\r\\n[Wed Sep 10 19:43:54 2025]Calling function: server_HTTP_response with arguments: (200, b\\\'<!DOCTYPE html>\\\\n<html lang="en">\\\\n<head>\\\\n  <meta charset="UTF-8">\\\\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\\\\n  <title>Document</title>\\\\n</head>\\\\n<body>\\\\n  dette er vores mandatory opgave\\\\n</body>\\\\n</html>\\\', {\\\'Content-Type\\\': \\\'text/html\\\'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\\r\\n(\\\'127.0.0.1\\\', 64981) - - [Wed Sep 10 19:43:54 2025] message resived: GET / HTTP/1.1\\r\\r\\nHost: localhost:10000\\r\\r\\nConnection: keep-alive\\r\\r\\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\\r\\r\\nsec-ch-ua-mobile: ?0\\r\\r\\nsec-ch-ua-platform: "Windows"\\r\\r\\nUpgrade-Insecure-Requests: 1\\r\\r\\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\\r\\r\\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\\r\\r\\nSec-Fetch-Site: none\\r\\r\\nSec-Fetch-Mode: navigate\\r\\r\\nSec-Fetch-User: ?1\\r\\r\\nSec-Fetch-Dest: document\\r\\r\\nAccept-Encoding: gzip, deflate, br, zstd\\r\\r\\nAccept-Language: en-US,en;q=0.9\\r\\n(\\\'127.0.0.1\\\', 64981) - - [Wed Sep 10 19:43:54 2025] connection closed\\r\\n(\\\'127.0.0.1\\\', 64982) - - [Wed Sep 10 19:43:54 2025] connected\\r\\n(\\\'127.0.0.1\\\', 64982) - - [Wed Sep 10 19:43:54 2025] message resived: GET /favicon.ico HTTP/1.1\\r\\r\\nHost: localhost:10000\\r\\r\\nConnection: keep-alive\\r\\r\\nsec-ch-ua-platform: "Windows"\\r\\r\\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\\r\\r\\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\\r\\r\\nsec-ch-ua-mobile: ?0\\r\\r\\nAccept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8\\r\\r\\nSec-Fetch-Site: same-origin\\r\\r\\nSec-Fetch-Mode: no-cors\\r\\r\\nSec-Fetch-Dest: image\\r\\r\\nReferer: http://localhost:10000/\\r\\r\\nAccept-Encoding: gzip, deflate, br, zstd\\r\\r\\nAccept-Language: en-US,en;q=0.9\\r\\n[Wed Sep 10 19:43:54 2025]Calling function: http_get_rel_path with arguments: (\\\'/favicon.ico\\\',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0006 seconds)\\r\\n[Wed Sep 10 19:43:54 2025]Calling function: server_HTTP_response with arguments: (404, b\\\'\\\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\\r\\n[Wed Sep 10 19:43:54 2025]Calling function: server_HTTP_response with arguments: (404, b\\\'\\\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\\r\\n(\\\'127.0.0.1\\\', 64982) - - [Wed Sep 10 19:43:54 2025] b\\\'HTTP/1.1 404 Not Found\\\\r\\\\nDate: Wed, 10 Sep 2025 17:43:54 GMT\\\\r\\\\nServer: mandatsy_http_server/0.1\\\\r\\\\nContent-Length: 0\\\\r\\\\nConnection: close\\\\r\\\\n\\\\r\\\\n\\\' 80\\r\\nSERVER - - [Wed Sep 10 19:43:54 2025] Error: [Errno 2] No such file or directory: \\\'favicon.ico\\\'!\\r\\n(\\\'127.0.0.1\\\', 64982) - - [Wed Sep 10 19:43:54 2025] connection closed\\r\\n(\\\'127.0.0.1\\\', 64983) - - [Wed Sep 10 19:43:54 2025] connected\\r\\n(\\\'127.0.0.1\\\', 64983) - - [Wed Sep 10 19:44:27 2025] connection closed\\r\\n - - [Wed Sep 10 19:46:50 2025] server is started.\\r\\n(\\\'127.0.0.1\\\', 65176) - - [Wed Sep 10 19:46:53 2025] connected\\r\\n(\\\'127.0.0.1\\\', 65176) - - [Wed Sep 10 19:46:53 2025] message resived: GET / HTTP/1.1\\r\\r\\nHost: localhost:10000\\r\\r\\nConnection: keep-alive\\r\\r\\nCache-Control: max-age=0\\r\\r\\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\\r\\r\\nsec-ch-ua-mobile: ?0\\r\\r\\nsec-ch-ua-platform: "Windows"\\r\\r\\nUpgrade-Insecure-Requests: 1\\r\\r\\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\\r\\r\\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\\r\\r\\nSec-Fetch-Site: none\\r\\r\\nSec-Fetch-Mode: navigate\\r\\r\\nSec-Fetch-User: ?1\\r\\r\\nSec-Fetch-Dest: document\\r\\r\\nAccept-Encoding: gzip, deflate, br, zstd\\r\\r\\nAccept-Language: en-US,en;q=0.9\\r\\n[Wed Sep 10 19:46:53 2025]Calling function: http_get_rel_path with arguments: (\\\'/\\\',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0006 seconds)\\r\\n[Wed Sep 10 19:46:53 2025]Calling function: server_HTTP_response with arguments: (200, b\\\'<!DOCTYPE html>\\\\n<html lang="en">\\\\n<head>\\\\n  <meta charset="UTF-8">\\\\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\\\\n  <title>Document</title>\\\\n</head>\\\\n<body>\\\\n  dette er vores mandatory opgave\\\\n</body>\\\\n</html>\\\', {\\\'Content-Type\\\': \\\'text/html\\\'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\\r\\n(\\\'127.0.0.1\\\', 65176) - - [Wed Sep 10 19:46:53 2025] message resived: GET / HTTP/1.1\\r\\r\\nHost: localhost:10000\\r\\r\\nConnection: keep-alive\\r\\r\\nCache-Control: max-age=0\\r\\r\\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\\r\\r\\nsec-ch-ua-mobile: ?0\\r\\r\\nsec-ch-ua-platform: "Windows"\\r\\r\\nUpgrade-Insecure-Requests: 1\\r\\r\\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\\r\\r\\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\\r\\r\\nSec-Fetch-Site: none\\r\\r\\nSec-Fetch-Mode: navigate\\r\\r\\nSec-Fetch-User: ?1\\r\\r\\nSec-Fetch-Dest: document\\r\\r\\nAccept-Encoding: gzip, deflate, br, zstd\\r\\r\\nAccept-Language: en-US,en;q=0.9\\r\\n(\\\'127.0.0.1\\\', 65176) - - [Wed Sep 10 19:46:53 2025] connection closed\\r\\n(\\\'127.0.0.1\\\', 65177) - - [Wed Sep 10 19:46:53 2025] connected\\r\\n(\\\'127.0.0.1\\\', 65177) - - [Wed Sep 10 19:47:15 2025] connection closed\\r\\n - - [Wed Sep 10 19:47:35 2025] server is started.\\r\\n(\\\'127.0.0.1\\\', 65277) - - [Wed Sep 10 19:47:38 2025] connected\\r\\n(\\\'127.0.0.1\\\', 65277) - - [Wed Sep 10 19:47:38 2025] message resived: GET / HTTP/1.1\\r\\r\\nHost: localhost:10000\\r\\r\\nConnection: keep-alive\\r\\r\\nCache-Control: max-age=0\\r\\r\\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\\r\\r\\nsec-ch-ua-mobile: ?0\\r\\r\\nsec-ch-ua-platform: "Windows"\\r\\r\\nUpgrade-Insecure-Requests: 1\\r\\r\\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\\r\\r\\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\\r\\r\\nSec-Fetch-Site: none\\r\\r\\nSec-Fetch-Mode: navigate\\r\\r\\nSec-Fetch-User: ?1\\r\\r\\nSec-Fetch-Dest: document\\r\\r\\nAccept-Encoding: gzip, deflate, br, zstd\\r\\r\\nAccept-Language: en-US,en;q=0.9\\r\\n[Wed Sep 10 19:47:38 2025]Calling function: http_get_rel_path with arguments: (\\\'/\\\',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0006 seconds)\\r\\n[Wed Sep 10 19:47:38 2025]Calling function: server_HTTP_response with arguments: (200, b\\\'<!DOCTYPE html>\\\\n<html lang="en">\\\\n<head>\\\\n  <meta charset="UTF-8">\\\\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\\\\n  <title>Document</title>\\\\n</head>\\\\n<body>\\\\n  dette er vores mandatory opgave\\\\n</body>\\\\n</html>\\\', {\\\'Content-Type\\\': \\\'text/html\\\'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\\r\\n(\\\'127.0.0.1\\\', 65277) - - [Wed Sep 10 19:47:38 2025] message resived: GET / HTTP/1.1\\r\\r\\nHost: localhost:10000\\r\\r\\nConnection: keep-alive\\r\\r\\nCache-Control: max-age=0\\r\\r\\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\\r\\r\\nsec-ch-ua-mobile: ?0\\r\\r\\nsec-ch-ua-platform: "Windows"\\r\\r\\nUpgrade-Insecure-Requests: 1\\r\\r\\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\\r\\r\\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\\r\\r\\nSec-Fetch-Site: none\\r\\r\\nSec-Fetch-Mode: navigate\\r\\r\\nSec-Fetch-User: ?1\\r\\r\\nSec-Fetch-Dest: document\\r\\r\\nAccept-Encoding: gzip, deflate, br, zstd\\r\\r\\nAccept-Language: en-US,en;q=0.9\\r\\n(\\\'127.0.0.1\\\', 65277) - - [Wed Sep 10 19:47:38 2025] connection closed\\r\\n(\\\'127.0.0.1\\\', 65278) - - [Wed Sep 10 19:47:38 2025] connected\\r\\n(\\\'127.0.0.1\\\', 65278) - - [Wed Sep 10 19:48:42 2025] message resived: \\r\\n[Wed Sep 10 19:48:42 2025]Calling function: server_HTTP_response with arguments: (400, b\\\'\\\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0003 seconds)\\r\\nSERVER - - [Wed Sep 10 19:48:42 2025] Error: The resived request lenght to short or long!\\r\\n(\\\'127.0.0.1\\\', 65278) - - [Wed Sep 10 19:48:42 2025] connection closed\\r\\n(\\\'127.0.0.1\\\', 65279) - - [Wed Sep 10 19:48:42 2025] connected\\r\\n(\\\'127.0.0.1\\\', 65279) - - [Wed Sep 10 19:48:42 2025] message resived: \\r\\n[Wed Sep 10 19:48:42 2025]Calling function: server_HTTP_response with arguments: (400, b\\\'\\\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\\r\\nSERVER - - [Wed Sep 10 19:48:42 2025] Error: The resived request lenght to short or long!\\r\\n(\\\'127.0.0.1\\\', 65279) - - [Wed Sep 10 19:48:42 2025] connection closed\\r\\n(\\\'127.0.0.1\\\', 65375) - - [Wed Sep 10 19:48:42 2025] connected\\r\\n(\\\'127.0.0.1\\\', 65375) - - [Wed Sep 10 19:48:42 2025] message resived: GET / HTTP/1.1\\r\\r\\nHost: localhost:10000\\r\\r\\nConnection: keep-alive\\r\\r\\nCache-Control: max-age=0\\r\\r\\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\\r\\r\\nsec-ch-ua-mobile: ?0\\r\\r\\nsec-ch-ua-platform: "Windows"\\r\\r\\nUpgrade-Insecure-Requests: 1\\r\\r\\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\\r\\r\\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\\r\\r\\nSec-Fetch-Site: none\\r\\r\\nSec-Fetch-Mode: navigate\\r\\r\\nSec-Fetch-User: ?1\\r\\r\\nSec-Fetch-Dest: document\\r\\r\\nAccept-Encoding: gzip, deflate, br, zstd\\r\\r\\nAccept-Language: en-US,en;q=0.9\\r\\n[Wed Sep 10 19:48:42 2025]Calling function: http_get_rel_path with arguments: (\\\'/\\\',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0008 seconds)\\r\\n[Wed Sep 10 19:48:42 2025]Calling function: server_HTTP_response with arguments: (200, b\\\'<!DOCTYPE html>\\\\n<html lang="en">\\\\n<head>\\\\n  <meta charset="UTF-8">\\\\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\\\\n  <title>Document</title>\\\\n</head>\\\\n<body>\\\\n  dette er vores mandatory opgave\\\\n</body>\\\\n</html>\\\', {\\\'Content-Type\\\': \\\'text/html\\\'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\\r\\n(\\\'127.0.0.1\\\', 65375) - - [Wed Sep 10 19:48:42 2025] message resived: GET / HTTP/1.1\\r\\r\\nHost: localhost:10000\\r\\r\\nConnection: keep-alive\\r\\r\\nCache-Control: max-age=0\\r\\r\\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\\r\\r\\nsec-ch-ua-mobile: ?0\\r\\r\\nsec-ch-ua-platform: "Windows"\\r\\r\\nUpgrade-Insecure-Requests: 1\\r\\r\\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\\r\\r\\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\\r\\r\\nSec-Fetch-Site: none\\r\\r\\nSec-Fetch-Mode: navigate\\r\\r\\nSec-Fetch-User: ?1\\r\\r\\nSec-Fetch-Dest: document\\r\\r\\nAccept-Encoding: gzip, deflate, br, zstd\\r\\r\\nAccept-Language: en-US,en;q=0.9\\r\\n(\\\'127.0.0.1\\\', 65375) - - [Wed Sep 10 19:48:42 2025] connection closed\\r\\n(\\\'127.0.0.1\\\', 65376) - - [Wed Sep 10 19:48:42 2025] connected\\r\\n(\\\'127.0.0.1\\\', 65376) - - [Wed Sep 10 19:48:48 2025] message resived: GET /test.html HTTP/1.1\\r\\r\\nHost: localhost:10000\\r\\r\\nConnection: keep-alive\\r\\r\\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\\r\\r\\nsec-ch-ua-mobile: ?0\\r\\r\\nsec-ch-ua-platform: "Windows"\\r\\r\\nUpgrade-Insecure-Requests: 1\\r\\r\\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\\r\\r\\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\\r\\r\\nSec-Fetch-Site: none\\r\\r\\nSec-Fetch-Mode: navigate\\r\\r\\nSec-Fetch-User: ?1\\r\\r\\nSec-Fetch-Dest: document\\r\\r\\nAccept-Encoding: gzip, deflate, br, zstd\\r\\r\\nAccept-Language: en-US,en;q=0.9\\r\\n[Wed Sep 10 19:48:48 2025]Calling function: http_get_rel_path with arguments: (\\\'/test.html\\\',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0006 seconds)\\r\\n[Wed Sep 10 19:48:48 2025]Calling function: server_HTTP_response with arguments: (200, b\\\'<!DOCTYPE html>\\\\n<html lang="en">\\\\n<head>\\\\n  <meta charset="UTF-8">\\\\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\\\\n  <title>test</title>\\\\n</head>\\\\n<body>\\\\n  this is test html\\\\n</body>\\\\n</html>\\\', {\\\'Content-Type\\\': \\\'text/html\\\'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\\r\\n(\\\'127.0.0.1\\\', 65376) - - [Wed Sep 10 19:48:48 2025] message resived: GET /test.html HTTP/1.1\\r\\r\\nHost: localhost:10000\\r\\r\\nConnection: keep-alive\\r\\r\\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\\r\\r\\nsec-ch-ua-mobile: ?0\\r\\r\\nsec-ch-ua-platform: "Windows"\\r\\r\\nUpgrade-Insecure-Requests: 1\\r\\r\\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\\r\\r\\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\\r\\r\\nSec-Fetch-Site: none\\r\\r\\nSec-Fetch-Mode: navigate\\r\\r\\nSec-Fetch-User: ?1\\r\\r\\nSec-Fetch-Dest: document\\r\\r\\nAccept-Encoding: gzip, deflate, br, zstd\\r\\r\\nAccept-Language: en-US,en;q=0.9\\r\\n(\\\'127.0.0.1\\\', 65376) - - [Wed Sep 10 19:48:48 2025] connection closed\\r\\n(\\\'127.0.0.1\\\', 65377) - - [Wed Sep 10 19:48:48 2025] connected\\r\\n(\\\'127.0.0.1\\\', 65377) - - [Wed Sep 10 19:49:01 2025] message resived: GET /log.txt HTTP/1.1\\r\\r\\nHost: localhost:10000\\r\\r\\nConnection: keep-alive\\r\\r\\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\\r\\r\\nsec-ch-ua-mobile: ?0\\r\\r\\nsec-ch-ua-platform: "Windows"\\r\\r\\nUpgrade-Insecure-Requests: 1\\r\\r\\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\\r\\r\\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\\r\\r\\nSec-Fetch-Site: none\\r\\r\\nSec-Fetch-Mode: navigate\\r\\r\\nSec-Fetch-User: ?1\\r\\r\\nSec-Fetch-Dest: document\\r\\r\\nAccept-Encoding: gzip, deflate, br, zstd\\r\\r\\nAccept-Language: en-US,en;q=0.9\\r\\n[Wed Sep 10 19:49:01 2025]Calling function: http_get_rel_path with arguments: (\\\'/log.txt\\\',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0006 seconds)\\r\\n[Wed Sep 10 19:49:01 2025]Calling function: server_HTTP_response with arguments: (404, b\\\'\\\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\\r\\n[Wed Sep 10 19:49:01 2025]Calling function: server_HTTP_response with arguments: (404, b\\\'\\\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\\r\\n(\\\'127.0.0.1\\\', 65377) - - [Wed Sep 10 19:49:01 2025] b\\\'HTTP/1.1 404 Not Found\\\\r\\\\nDate: Wed, 10 Sep 2025 17:49:01 GMT\\\\r\\\\nServer: mandatsy_http_server/0.1\\\\r\\\\nContent-Length: 0\\\\r\\\\nConnection: close\\\\r\\\\n\\\\r\\\\n\\\' 80\\r\\n\', {\'Content-Type\': \'text/html\'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0007 seconds)\r\n(\'127.0.0.1\', 65377) - - [Wed Sep 10 19:49:01 2025] message resived: GET /log.txt HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9\r\n(\'127.0.0.1\', 65377) - - [Wed Sep 10 19:49:01 2025] connection closed\r\n(\'127.0.0.1\', 65385) - - [Wed Sep 10 19:49:01 2025] connected\r\n(\'127.0.0.1\', 65385) - - [Wed Sep 10 19:50:09 2025] message resived: \r\n[Wed Sep 10 19:50:09 2025]Calling function: server_HTTP_response with arguments: (400, b\'\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0003 seconds)\r\nSERVER - - [Wed Sep 10 19:50:09 2025] Error: The resived request lenght to short or long!\r\n(\'127.0.0.1\', 65385) - - [Wed Sep 10 19:50:09 2025] connection closed\r\n - - [Wed Sep 10 22:26:28 2025] server is started.\r\n(\'127.0.0.1\', 57730) - - [Wed Sep 10 22:26:36 2025] connected\r\n(\'127.0.0.1\', 57730) - - [Wed Sep 10 22:26:36 2025] message resived: GET / HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9\r\n[Wed Sep 10 22:26:36 2025]Calling function: http_get_rel_path with arguments: (\'/\',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0002 seconds)\r\n[Wed Sep 10 22:26:36 2025]Calling function: server_HTTP_response with arguments: (200, b\'<!DOCTYPE html>\\n<html lang="en">\\n<head>\\n  <meta charset="UTF-8">\\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\\n  <title>Document</title>\\n</head>\\n<body>\\n  dette er vores mandatory opgave\\n</body>\\n</html>\', {\'Content-Type\': \'text/html\'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0003 seconds)\r\n(\'127.0.0.1\', 57730) - - [Wed Sep 10 22:26:36 2025] message resived: GET / HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9\r\n(\'127.0.0.1\', 57730) - - [Wed Sep 10 22:26:36 2025] connection closed\r\n(\'127.0.0.1\', 57731) - - [Wed Sep 10 22:26:36 2025] connected\r\n(\'127.0.0.1\', 57731) - - [Wed Sep 10 22:26:39 2025] message resived: GET /awdawd HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9\r\n[Wed Sep 10 22:26:39 2025]Calling function: http_get_rel_path with arguments: (\'/awdawd\',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0003 seconds)\r\n[Wed Sep 10 22:26:39 2025]Calling function: server_HTTP_response with arguments: (404, b\'\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\r\n[Wed Sep 10 22:26:39 2025]Calling function: server_HTTP_response with arguments: (404, b\'\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\r\n(\'127.0.0.1\', 57731) - - [Wed Sep 10 22:26:39 2025] b\'HTTP/1.1 404 Not Found\\r\\nDate: Wed, 10 Sep 2025 20:26:39 GMT\\r\\nServer: mandatory_http_server/0.1\\r\\nContent-Length: 0\\r\\nConnection: close\\r\\n\\r\\n\' 80\r\nSERVER - - [Wed Sep 10 22:26:39 2025] Error: [Errno 2] No such file or directory: \'awdawd\'!\r\n(\'127.0.0.1\', 57731) - - [Wed Sep 10 22:26:39 2025] connection closed\r\n(\'127.0.0.1\', 57732) - - [Wed Sep 10 22:26:39 2025] connected\r\n(\'127.0.0.1\', 57732) - - [Wed Sep 10 22:26:43 2025] message resived: GET /awdawd.http HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9\r\n[Wed Sep 10 22:26:43 2025]Calling function: http_get_rel_path with arguments: (\'/awdawd.http\',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0009 seconds)\r\n[Wed Sep 10 22:26:43 2025]Calling function: server_HTTP_response with arguments: (404, b\'\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\r\n[Wed Sep 10 22:26:43 2025]Calling function: server_HTTP_response with arguments: (404, b\'\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\r\n(\'127.0.0.1\', 57732) - - [Wed Sep 10 22:26:43 2025] b\'HTTP/1.1 404 Not Found\\r\\nDate: Wed, 10 Sep 2025 20:26:43 GMT\\r\\nServer: mandatory_http_server/0.1\\r\\nContent-Length: 0\\r\\nConnection: close\\r\\n\\r\\n\' 80\r\nSERVER - - [Wed Sep 10 22:26:43 2025] Error: [Errno 2] No such file or directory: \'awdawd.http\'!\r\n(\'127.0.0.1\', 57732) - - [Wed Sep 10 22:26:43 2025] connection closed\r\n(\'127.0.0.1\', 57744) - - [Wed Sep 10 22:26:43 2025] connected\r\n(\'127.0.0.1\', 57744) - - [Wed Sep 10 22:27:03 2025] message resived: GET /log.txt HTTP/1.1\r\r\nHost: localhost:10000\r\r\nConnection: keep-alive\r\r\nsec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"\r\r\nsec-ch-ua-mobile: ?0\r\r\nsec-ch-ua-platform: "Windows"\r\r\nUpgrade-Insecure-Requests: 1\r\r\nUser-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\r\r\nAccept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7\r\r\nSec-Fetch-Site: none\r\r\nSec-Fetch-Mode: navigate\r\r\nSec-Fetch-User: ?1\r\r\nSec-Fetch-Dest: document\r\r\nAccept-Encoding: gzip, deflate, br, zstd\r\r\nAccept-Language: en-US,en;q=0.9\r\n[Wed Sep 10 22:27:03 2025]Calling function: http_get_rel_path with arguments: (\'/log.txt\',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0002 seconds)\r\n[Wed Sep 10 22:27:03 2025]Calling function: server_HTTP_response with arguments: (404, b\'\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\r\n[Wed Sep 10 22:27:03 2025]Calling function: server_HTTP_response with arguments: (404, b\'\') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)\r\n(\'127.0.0.1\', 57744) - - [Wed Sep 10 22:27:03 2025] b\'HTTP/1.1 404 Not Found\\r\\nDate: Wed, 10 Sep 2025 20:27:03 GMT\\r\\nServer: mandatory_http_server/0.1\\r\\nContent-Length: 0\\r\\nConnection: close\\r\\n\\r\\n\' 80\r\n', {'Content-Type': 'text/html'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0010 seconds)
+('127.0.0.1', 57744) - - [Wed Sep 10 22:27:03 2025] message resived: GET /log.txt HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+('127.0.0.1', 57744) - - [Wed Sep 10 22:27:03 2025] connection closed
+('127.0.0.1', 57751) - - [Wed Sep 10 22:27:03 2025] connected
+('127.0.0.1', 57751) - - [Wed Sep 10 22:28:36 2025] message resived: 
+[Wed Sep 10 22:28:36 2025]Calling function: server_HTTP_response with arguments: (400, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+SERVER - - [Wed Sep 10 22:28:36 2025] Error: The resived request lenght to short or long!
+('127.0.0.1', 57751) - - [Wed Sep 10 22:28:36 2025] connection closed
+('127.0.0.1', 57860) - - [Wed Sep 10 22:28:36 2025] connected
+('127.0.0.1', 57860) - - [Wed Sep 10 22:28:36 2025] message resived: GET /log.tx HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+[Wed Sep 10 22:28:36 2025]Calling function: http_get_rel_path with arguments: ('/log.tx',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0007 seconds)
+[Wed Sep 10 22:28:36 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+[Wed Sep 10 22:28:36 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+('127.0.0.1', 57860) - - [Wed Sep 10 22:28:36 2025] b'HTTP/1.1 404 Not Found\r\nDate: Wed, 10 Sep 2025 20:28:36 GMT\r\nServer: mandatory_http_server/0.1\r\nContent-Length: 0\r\nConnection: close\r\n\r\n' 80
+SERVER - - [Wed Sep 10 22:28:36 2025] Error: [Errno 2] No such file or directory: 'log.tx'!
+('127.0.0.1', 57860) - - [Wed Sep 10 22:28:36 2025] connection closed
+('127.0.0.1', 57861) - - [Wed Sep 10 22:28:36 2025] connected
+('127.0.0.1', 57861) - - [Wed Sep 10 22:28:38 2025] message resived: GET /log HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+[Wed Sep 10 22:28:38 2025]Calling function: http_get_rel_path with arguments: ('/log',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0007 seconds)
+[Wed Sep 10 22:28:38 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+[Wed Sep 10 22:28:38 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0003 seconds)
+('127.0.0.1', 57861) - - [Wed Sep 10 22:28:38 2025] b'HTTP/1.1 404 Not Found\r\nDate: Wed, 10 Sep 2025 20:28:38 GMT\r\nServer: mandatory_http_server/0.1\r\nContent-Length: 0\r\nConnection: close\r\n\r\n' 80
+SERVER - - [Wed Sep 10 22:28:38 2025] Error: [Errno 2] No such file or directory: 'log'!
+('127.0.0.1', 57861) - - [Wed Sep 10 22:28:38 2025] connection closed
+('127.0.0.1', 57863) - - [Wed Sep 10 22:28:38 2025] connected
+('127.0.0.1', 57863) - - [Wed Sep 10 22:28:43 2025] message resived: GET /404 HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+[Wed Sep 10 22:28:43 2025]Calling function: http_get_rel_path with arguments: ('/404',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0007 seconds)
+[Wed Sep 10 22:28:43 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+[Wed Sep 10 22:28:43 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+('127.0.0.1', 57863) - - [Wed Sep 10 22:28:43 2025] b'HTTP/1.1 404 Not Found\r\nDate: Wed, 10 Sep 2025 20:28:43 GMT\r\nServer: mandatory_http_server/0.1\r\nContent-Length: 0\r\nConnection: close\r\n\r\n' 80
+SERVER - - [Wed Sep 10 22:28:43 2025] Error: [Errno 2] No such file or directory: '404'!
+('127.0.0.1', 57863) - - [Wed Sep 10 22:28:43 2025] connection closed
+('127.0.0.1', 57873) - - [Wed Sep 10 22:28:43 2025] connected
+('127.0.0.1', 57873) - - [Wed Sep 10 22:30:19 2025] message resived: 
+[Wed Sep 10 22:30:19 2025]Calling function: server_HTTP_response with arguments: (400, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0003 seconds)
+SERVER - - [Wed Sep 10 22:30:19 2025] Error: The resived request lenght to short or long!
+('127.0.0.1', 57873) - - [Wed Sep 10 22:30:19 2025] connection closed
+('127.0.0.1', 57972) - - [Wed Sep 10 22:31:00 2025] connected
+('127.0.0.1', 57972) - - [Wed Sep 10 22:31:00 2025] message resived: GET /foo.html HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+[Wed Sep 10 22:31:00 2025]Calling function: http_get_rel_path with arguments: ('/foo.html',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0007 seconds)
+[Wed Sep 10 22:31:00 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+[Wed Sep 10 22:31:00 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+('127.0.0.1', 57972) - - [Wed Sep 10 22:31:00 2025] b'HTTP/1.1 404 Not Found\r\nDate: Wed, 10 Sep 2025 20:31:00 GMT\r\nServer: mandatory_http_server/0.1\r\nContent-Length: 0\r\nConnection: close\r\n\r\n' 80
+SERVER - - [Wed Sep 10 22:31:00 2025] Error: [Errno 2] No such file or directory: 'foo.html'!
+('127.0.0.1', 57972) - - [Wed Sep 10 22:31:00 2025] connection closed
+('127.0.0.1', 57973) - - [Wed Sep 10 22:31:00 2025] connected
+('127.0.0.1', 57973) - - [Wed Sep 10 22:31:11 2025] message resived: GET /index.html HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+[Wed Sep 10 22:31:11 2025]Calling function: http_get_rel_path with arguments: ('/index.html',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0008 seconds)
+[Wed Sep 10 22:31:11 2025]Calling function: server_HTTP_response with arguments: (200, b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="UTF-8">\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\n  <title>Document</title>\n</head>\n<body>\n  dette er vores mandatory opgave\n</body>\n</html>', {'Content-Type': 'text/html'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0003 seconds)
+('127.0.0.1', 57973) - - [Wed Sep 10 22:31:11 2025] message resived: GET /index.html HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+('127.0.0.1', 57973) - - [Wed Sep 10 22:31:11 2025] connection closed
+('127.0.0.1', 57974) - - [Wed Sep 10 22:31:11 2025] connected
+('127.0.0.1', 57974) - - [Wed Sep 10 22:32:45 2025] message resived: 
+[Wed Sep 10 22:32:45 2025]Calling function: server_HTTP_response with arguments: (400, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+SERVER - - [Wed Sep 10 22:32:45 2025] Error: The resived request lenght to short or long!
+('127.0.0.1', 57974) - - [Wed Sep 10 22:32:45 2025] connection closed
+('127.0.0.1', 58060) - - [Wed Sep 10 22:32:49 2025] connected
+('127.0.0.1', 58060) - - [Wed Sep 10 22:32:50 2025] message resived: GET /foo.html HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+Cache-Control: max-age=0
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+[Wed Sep 10 22:32:50 2025]Calling function: http_get_rel_path with arguments: ('/foo.html',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0009 seconds)
+[Wed Sep 10 22:32:50 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0003 seconds)
+[Wed Sep 10 22:32:50 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+('127.0.0.1', 58060) - - [Wed Sep 10 22:32:50 2025] b'HTTP/1.1 404 Not Found\r\nDate: Wed, 10 Sep 2025 20:32:50 GMT\r\nServer: mandatory_http_server/0.1\r\nContent-Length: 0\r\nConnection: close\r\n\r\n' 80
+SERVER - - [Wed Sep 10 22:32:50 2025] Error: [Errno 2] No such file or directory: 'foo.html'!
+('127.0.0.1', 58060) - - [Wed Sep 10 22:32:50 2025] connection closed
+('127.0.0.1', 58061) - - [Wed Sep 10 22:32:50 2025] connected
+('127.0.0.1', 58061) - - [Wed Sep 10 22:32:53 2025] message resived: GET /foo.html HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+Cache-Control: max-age=0
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: cross-site
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+[Wed Sep 10 22:32:53 2025]Calling function: http_get_rel_path with arguments: ('/foo.html',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0007 seconds)
+[Wed Sep 10 22:32:53 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0003 seconds)
+[Wed Sep 10 22:32:53 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+('127.0.0.1', 58061) - - [Wed Sep 10 22:32:53 2025] b'HTTP/1.1 404 Not Found\r\nDate: Wed, 10 Sep 2025 20:32:53 GMT\r\nServer: mandatory_http_server/0.1\r\nContent-Length: 0\r\nConnection: close\r\n\r\n' 80
+SERVER - - [Wed Sep 10 22:32:53 2025] Error: [Errno 2] No such file or directory: 'foo.html'!
+('127.0.0.1', 58061) - - [Wed Sep 10 22:32:53 2025] connection closed
+('127.0.0.1', 58073) - - [Wed Sep 10 22:32:53 2025] connected
+('127.0.0.1', 58073) - - [Wed Sep 10 22:33:56 2025] message resived: 
+[Wed Sep 10 22:33:56 2025]Calling function: server_HTTP_response with arguments: (400, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0003 seconds)
+SERVER - - [Wed Sep 10 22:33:56 2025] Error: The resived request lenght to short or long!
+('127.0.0.1', 58073) - - [Wed Sep 10 22:33:56 2025] connection closed
+ - - [Wed Sep 10 22:36:06 2025] server is started.
+('127.0.0.1', 58301) - - [Wed Sep 10 22:36:07 2025] connected
+('127.0.0.1', 58301) - - [Wed Sep 10 22:36:07 2025] message resived: GET /foo.html HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+Cache-Control: max-age=0
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: cross-site
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+[Wed Sep 10 22:36:07 2025]Calling function: http_get_rel_path with arguments: ('/foo.html',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0007 seconds)
+[Wed Sep 10 22:36:07 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+[Wed Sep 10 22:36:07 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+('127.0.0.1', 58301) - - [Wed Sep 10 22:36:07 2025] b'HTTP/1.1 404 Not Found\r\nDate: Wed, 10 Sep 2025 20:36:07 GMT\r\nServer: mandatory_http_server/0.1\r\nContent-Length: 0\r\nConnection: close\r\n\r\n' 80
+ - - [Wed Sep 10 22:36:42 2025] server is started.
+('127.0.0.1', 58345) - - [Wed Sep 10 22:36:43 2025] connected
+('127.0.0.1', 58345) - - [Wed Sep 10 22:36:43 2025] message resived: GET /foo.html HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+Cache-Control: max-age=0
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: cross-site
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+[Wed Sep 10 22:36:43 2025]Calling function: http_get_rel_path with arguments: ('/foo.html',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0007 seconds)
+[Wed Sep 10 22:36:43 2025]Calling function: server_HTTP_response with arguments: (404, b'404 Not Found') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+[Wed Sep 10 22:36:43 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+('127.0.0.1', 58345) - - [Wed Sep 10 22:36:43 2025] b'HTTP/1.1 404 Not Found\r\nDate: Wed, 10 Sep 2025 20:36:43 GMT\r\nServer: mandatory_http_server/0.1\r\nContent-Length: 0\r\nConnection: close\r\n\r\n' 80
+ - - [Wed Sep 10 22:37:06 2025] server is started.
+('127.0.0.1', 58360) - - [Wed Sep 10 22:37:07 2025] connected
+('127.0.0.1', 58360) - - [Wed Sep 10 22:37:07 2025] message resived: GET /foo.html HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+Cache-Control: max-age=0
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: cross-site
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+[Wed Sep 10 22:37:07 2025]Calling function: http_get_rel_path with arguments: ('/foo.html',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0007 seconds)
+[Wed Sep 10 22:37:07 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+[Wed Sep 10 22:37:07 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+('127.0.0.1', 58360) - - [Wed Sep 10 22:37:07 2025] b'HTTP/1.1 404 Not Found\r\nDate: Wed, 10 Sep 2025 20:37:07 GMT\r\nServer: mandatory_http_server/0.1\r\nContent-Length: 0\r\nConnection: close\r\n\r\n' 80
+SERVER - - [Wed Sep 10 22:37:07 2025] Error: [Errno 2] No such file or directory: 'foo.html'!
+('127.0.0.1', 58360) - - [Wed Sep 10 22:37:07 2025] connection closed
+('127.0.0.1', 58361) - - [Wed Sep 10 22:37:07 2025] connected
+('127.0.0.1', 58361) - - [Wed Sep 10 22:37:17 2025] connection closed
+ - - [Wed Sep 10 22:37:19 2025] server is started.
+('127.0.0.1', 58371) - - [Wed Sep 10 22:37:19 2025] connected
+('127.0.0.1', 58371) - - [Wed Sep 10 22:37:19 2025] message resived: GET /foo.html HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+Cache-Control: max-age=0
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: cross-site
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+[Wed Sep 10 22:37:19 2025]Calling function: http_get_rel_path with arguments: ('/foo.html',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0007 seconds)
+[Wed Sep 10 22:37:19 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+[Wed Sep 10 22:37:19 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+('127.0.0.1', 58371) - - [Wed Sep 10 22:37:19 2025] b'HTTP/1.1 404 Not Found\r\nDate: Wed, 10 Sep 2025 20:37:19 GMT\r\nServer: mandatory_http_server/0.1\r\nContent-Length: 0\r\nConnection: close\r\n\r\n' 80
+ - - [Wed Sep 10 22:37:37 2025] server is started.
+('127.0.0.1', 58388) - - [Wed Sep 10 22:37:38 2025] connected
+('127.0.0.1', 58388) - - [Wed Sep 10 22:37:38 2025] message resived: GET /foo.html HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+Cache-Control: max-age=0
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: cross-site
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+[Wed Sep 10 22:37:38 2025]Calling function: http_get_rel_path with arguments: ('/foo.html',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0007 seconds)
+[Wed Sep 10 22:37:38 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+[Wed Sep 10 22:37:38 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+('127.0.0.1', 58388) - - [Wed Sep 10 22:37:38 2025] b'HTTP/1.1 404 Not Found\r\nDate: Wed, 10 Sep 2025 20:37:38 GMT\r\nServer: mandatory_http_server/0.1\r\nContent-Length: 0\r\nConnection: close\r\n\r\n' 80
+ - - [Wed Sep 10 22:37:49 2025] server is started.
+('127.0.0.1', 58412) - - [Wed Sep 10 22:37:50 2025] connected
+('127.0.0.1', 58412) - - [Wed Sep 10 22:37:50 2025] message resived: GET /foo.html HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+Cache-Control: max-age=0
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: cross-site
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+[Wed Sep 10 22:37:50 2025]Calling function: http_get_rel_path with arguments: ('/foo.html',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0010 seconds)
+[Wed Sep 10 22:37:50 2025]Calling function: server_HTTP_response with arguments: (404, b'404 Not Found') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+[Wed Sep 10 22:37:50 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+('127.0.0.1', 58412) - - [Wed Sep 10 22:37:50 2025] b'HTTP/1.1 404 Not Found\r\nDate: Wed, 10 Sep 2025 20:37:50 GMT\r\nServer: mandatory_http_server/0.1\r\nContent-Length: 0\r\nConnection: close\r\n\r\n' 80
+('127.0.0.1', 58412) - - [Wed Sep 10 22:37:50 2025] connection closed
+('127.0.0.1', 58413) - - [Wed Sep 10 22:37:50 2025] connected
+('127.0.0.1', 58413) - - [Wed Sep 10 22:37:57 2025] connection closed
+ - - [Wed Sep 10 22:38:00 2025] server is started.
+('127.0.0.1', 58425) - - [Wed Sep 10 22:38:00 2025] connected
+('127.0.0.1', 58425) - - [Wed Sep 10 22:38:00 2025] message resived: GET /foo.html HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+Cache-Control: max-age=0
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: cross-site
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+[Wed Sep 10 22:38:00 2025]Calling function: http_get_rel_path with arguments: ('/foo.html',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0008 seconds)
+[Wed Sep 10 22:38:00 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0003 seconds)
+[Wed Sep 10 22:38:00 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+('127.0.0.1', 58425) - - [Wed Sep 10 22:38:00 2025] b'HTTP/1.1 404 Not Found\r\nDate: Wed, 10 Sep 2025 20:38:00 GMT\r\nServer: mandatory_http_server/0.1\r\nContent-Length: 0\r\nConnection: close\r\n\r\n' 80
+('127.0.0.1', 58425) - - [Wed Sep 10 22:38:00 2025] connection closed
+('127.0.0.1', 58426) - - [Wed Sep 10 22:38:00 2025] connected
+('127.0.0.1', 58426) - - [Wed Sep 10 22:38:02 2025] message resived: GET /foo.html HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+Cache-Control: max-age=0
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: cross-site
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+[Wed Sep 10 22:38:02 2025]Calling function: http_get_rel_path with arguments: ('/foo.html',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0008 seconds)
+[Wed Sep 10 22:38:02 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+[Wed Sep 10 22:38:02 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+('127.0.0.1', 58426) - - [Wed Sep 10 22:38:02 2025] b'HTTP/1.1 404 Not Found\r\nDate: Wed, 10 Sep 2025 20:38:02 GMT\r\nServer: mandatory_http_server/0.1\r\nContent-Length: 0\r\nConnection: close\r\n\r\n' 80
+('127.0.0.1', 58426) - - [Wed Sep 10 22:38:02 2025] connection closed
+('127.0.0.1', 58432) - - [Wed Sep 10 22:38:02 2025] connected
+('127.0.0.1', 58432) - - [Wed Sep 10 22:38:06 2025] message resived: GET /foo.html HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+Cache-Control: max-age=0
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: cross-site
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+[Wed Sep 10 22:38:06 2025]Calling function: http_get_rel_path with arguments: ('/foo.html',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0007 seconds)
+[Wed Sep 10 22:38:06 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+[Wed Sep 10 22:38:06 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0003 seconds)
+('127.0.0.1', 58432) - - [Wed Sep 10 22:38:06 2025] b'HTTP/1.1 404 Not Found\r\nDate: Wed, 10 Sep 2025 20:38:06 GMT\r\nServer: mandatory_http_server/0.1\r\nContent-Length: 0\r\nConnection: close\r\n\r\n' 80
+('127.0.0.1', 58432) - - [Wed Sep 10 22:38:06 2025] connection closed
+('127.0.0.1', 58434) - - [Wed Sep 10 22:38:07 2025] connected
+('127.0.0.1', 58434) - - [Wed Sep 10 22:39:26 2025] message resived: 
+[Wed Sep 10 22:39:26 2025]Calling function: server_HTTP_response with arguments: (400, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0003 seconds)
+SERVER - - [Wed Sep 10 22:39:26 2025] Error: The resived request lenght to short or long!
+('127.0.0.1', 58434) - - [Wed Sep 10 22:39:26 2025] connection closed
+('127.0.0.1', 58500) - - [Wed Sep 10 22:39:57 2025] connected
+('127.0.0.1', 58500) - - [Wed Sep 10 22:39:57 2025] message resived: GET /foo.html HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+Cache-Control: max-age=0
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: cross-site
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+[Wed Sep 10 22:39:57 2025]Calling function: http_get_rel_path with arguments: ('/foo.html',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0008 seconds)
+[Wed Sep 10 22:39:57 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+[Wed Sep 10 22:39:57 2025]Calling function: server_HTTP_response with arguments: (404, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+('127.0.0.1', 58500) - - [Wed Sep 10 22:39:57 2025] b'HTTP/1.1 404 Not Found\r\nDate: Wed, 10 Sep 2025 20:39:57 GMT\r\nServer: mandatory_http_server/0.1\r\nContent-Length: 0\r\nConnection: close\r\n\r\n' 80
+('127.0.0.1', 58500) - - [Wed Sep 10 22:39:57 2025] connection closed
+('127.0.0.1', 58501) - - [Wed Sep 10 22:39:57 2025] connected
+('127.0.0.1', 58501) - - [Wed Sep 10 22:39:58 2025] message resived: GET / HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+[Wed Sep 10 22:39:58 2025]Calling function: http_get_rel_path with arguments: ('/',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0009 seconds)
+[Wed Sep 10 22:39:58 2025]Calling function: server_HTTP_response with arguments: (200, b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="UTF-8">\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\n  <title>Document</title>\n</head>\n<body>\n  dette er vores mandatory opgave\n</body>\n</html>', {'Content-Type': 'text/html'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0003 seconds)
+('127.0.0.1', 58501) - - [Wed Sep 10 22:39:58 2025] message resived: GET / HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+('127.0.0.1', 58501) - - [Wed Sep 10 22:39:58 2025] connection closed
+('127.0.0.1', 58502) - - [Wed Sep 10 22:39:58 2025] connected
+('127.0.0.1', 58502) - - [Wed Sep 10 22:41:16 2025] message resived: 
+[Wed Sep 10 22:41:16 2025]Calling function: server_HTTP_response with arguments: (400, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+SERVER - - [Wed Sep 10 22:41:16 2025] Error: The resived request lenght to short or long!
+('127.0.0.1', 58502) - - [Wed Sep 10 22:41:16 2025] connection closed
+ - - [Wed Sep 10 22:59:16 2025] server is started.
+('127.0.0.1', 59067) - - [Wed Sep 10 22:59:19 2025] connected
+('127.0.0.1', 59067) - - [Wed Sep 10 22:59:19 2025] message resived: GET / HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+Cache-Control: max-age=0
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+[Wed Sep 10 22:59:19 2025]Calling function: http_get_rel_path with arguments: ('/',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0003 seconds)
+[Wed Sep 10 22:59:19 2025]Calling function: server_HTTP_response with arguments: (200, b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="UTF-8">\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\n  <title>Document</title>\n</head>\n<body>\n  dette er vores mandatory opgave\n</body>\n</html>', {'Content-Type': 'text/html'}) and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+('127.0.0.1', 59067) - - [Wed Sep 10 22:59:19 2025] message resived: GET / HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+Cache-Control: max-age=0
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+('127.0.0.1', 59067) - - [Wed Sep 10 22:59:19 2025] connection closed
+('127.0.0.1', 59068) - - [Wed Sep 10 22:59:19 2025] connected
+('127.0.0.1', 59068) - - [Wed Sep 10 22:59:22 2025] message resived: GET /awd HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+[Wed Sep 10 22:59:22 2025]Calling function: http_get_rel_path with arguments: ('/awd',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0007 seconds)
+[Wed Sep 10 22:59:22 2025]Calling function: server_HTTP_response with arguments: (404, b'404 Not Found') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+[Wed Sep 10 22:59:22 2025]Calling function: server_HTTP_response with arguments: (404, b'404 Not Found') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0003 seconds)
+('127.0.0.1', 59068) - - [Wed Sep 10 22:59:22 2025] b'HTTP/1.1 404 Not Found\r\nDate: Wed, 10 Sep 2025 20:59:22 GMT\r\nServer: mandatory_http_server/0.1\r\nContent-Length: 13\r\nConnection: close\r\n\r\n404 Not Found' 80
+('127.0.0.1', 59068) - - [Wed Sep 10 22:59:22 2025] connection closed
+('127.0.0.1', 59069) - - [Wed Sep 10 22:59:22 2025] connected
+('127.0.0.1', 59069) - - [Wed Sep 10 22:59:36 2025] message resived: GET /notFound.html HTTP/1.1
+Host: localhost:10000
+Connection: keep-alive
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-US,en;q=0.9
+[Wed Sep 10 22:59:36 2025]Calling function: http_get_rel_path with arguments: ('/notFound.html',) and keyword arguments: {}Function: http_get_rel_path (Execution time: 0.0007 seconds)
+[Wed Sep 10 22:59:36 2025]Calling function: server_HTTP_response with arguments: (404, b'404 Not Found') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+[Wed Sep 10 22:59:36 2025]Calling function: server_HTTP_response with arguments: (404, b'404 Not Found') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+('127.0.0.1', 59069) - - [Wed Sep 10 22:59:36 2025] b'HTTP/1.1 404 Not Found\r\nDate: Wed, 10 Sep 2025 20:59:36 GMT\r\nServer: mandatory_http_server/0.1\r\nContent-Length: 13\r\nConnection: close\r\n\r\n404 Not Found' 80
+('127.0.0.1', 59069) - - [Wed Sep 10 22:59:36 2025] connection closed
+('127.0.0.1', 59081) - - [Wed Sep 10 22:59:36 2025] connected
+('127.0.0.1', 59081) - - [Wed Sep 10 23:00:40 2025] message resived: 
+[Wed Sep 10 23:00:40 2025]Calling function: server_HTTP_response with arguments: (400, b'') and keyword arguments: {}Function: server_HTTP_response (Execution time: 0.0002 seconds)
+SERVER - - [Wed Sep 10 23:00:40 2025] Error: The resived request lenght to short or long!
+('127.0.0.1', 59081) - - [Wed Sep 10 23:00:40 2025] connection closed
